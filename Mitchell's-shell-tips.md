@@ -1,12 +1,19 @@
 # `.bashrc` additions
 ## For easy project sharing add this to your `.bashrc`
-```
+```shell
 umask 002
+```
+
+# `bash` scripting
+## Start *every* `bash` script with
+```shell
+#!/usr/bin/env bash                                                                                                                                                                                            
+set -euo pipefail 
 ```
 
 # Better history with the up arrow in shell
 For better history text completion in bash add the following to `~/.inputrc`:
-```
+```shell
 # Press up-arrow for previous matching command
 "\e[A":history-search-backward
 # Press down-arrow for next matching command
@@ -26,11 +33,11 @@ Host stergachis
   ForwardAgent yes 
 ```
 modify your user name, and then type:
-```
+```shell
 ssh stergachis
 ```
 and then all subsequent calls to
-```
+```shell
 ssh stergachis
 ```
 won’t require that you login as long as the first session is still open.
