@@ -1,9 +1,6 @@
 Welcome to the Miscellaneous_lab_wiki!
 
-## Description
-
-This repository is meant to host a collection of wiki pages for the Stergachis lab. Click on Wiki to begin browsing or creating new pages: 
-[WIKI](https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki)
+Please add a New Page to start contributing, or navigate the existing pages to learn more. 
 
 ## Level of Support
 
