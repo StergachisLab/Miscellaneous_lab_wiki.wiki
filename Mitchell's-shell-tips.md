@@ -6,6 +6,7 @@ umask 002
 
 # `bash` scripting
 ## Start *every* `bash` script with
+These options make it so that once there is an error in the bash script the script ends with an error status. It also errors if there are unset variables (`-u`).
 ```shell
 #!/usr/bin/env bash                                                                                                                                                                                            
 set -euo pipefail 
