@@ -1,6 +1,5 @@
 # `.bashrc` additions
-## for easy project sharing
-add this to your `.bashrc`
+## For easy project sharing add this to your `.bashrc`
 ```
 umask 002
 ```
