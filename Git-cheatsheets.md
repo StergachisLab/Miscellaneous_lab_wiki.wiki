@@ -1,4 +1,4 @@
-## Common commands
+## Most common commands
 | Command | Description |
 | - | - |
 | `git init`                                | Creating a local repository |
@@ -15,30 +15,20 @@
 | `git commit --amend`                                | Modify the last commit |
 | `git log`                                | Display the commit log |
 | `git show`                                | Display the latest commit content |
-| `git add .`                                | Register all of the files and directories to index |
 | `git push [remote] [branch]`                                | Submit to commit the local repository to the remote repository |
 | `git push origin master`          | Submit to commit the master of the local repository to the master of the remote repository |
 | `git merge [branch]`                                | Merge the branch |
 | `git fetch [remote]`                                | Confirm the change of the remote repository |
+| `git cherry-pick [commit id]`             |Copy the commit of another branch to the current branch |
+| `git browse | open https://github.com/USER_NAME/REPOSITORY_NAME`                                | Open a page of the project of GitHub |
+| `git show`                                | Display the latest commit content |
+| `git show`                                | Display the latest commit content |
+| `git show`                                | Display the latest commit content |
+| `git show`                                | Display the latest commit content |
 
-
-## cherry-pick
-
-Copy the commit of another branch to the current branch
 
 ```
-$ git cherry-pick [commit id]
-```
-
-## browse, open
-
-Open a page of the project of GitHub
-
-```
-$ git browse
-```
-```
-$ open https://github.com/USER_NAME/REPOSITORY_NAME
+$ 
 ```
 
 Open a page of the issues of the project of GitHub
