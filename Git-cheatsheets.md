@@ -4,12 +4,6 @@
 | `git init`                                | Creating a local repository |
 | `git clone [repository_path] [new repository path]`             | Copy the project from the remote repository |
 | `git clone --depth 1 [repository_path]`                     | Copy the project to get only the latest revision |
-| `git branch [branch]`                                | Creating a branch |
-| `git branch -a`                                | Display list of branches |
-| `git branch -r`                                | Display the remote branch |
-| `git branch -d [branch]`                                | Delete the branch |
-| `git checkout [branch]`                                | Switch the branch |
-| `git checkout -b [branch]`                                | Switching to create a branch |
 | `git diff`                                | Display the differences of changed files |
 | `git status`                                | Display a list of changed files |
 | `git add [filename]`                                | Register files and directories to index |
@@ -21,16 +15,11 @@
 | `git commit --amend`                                | Modify the last commit |
 | `git log`                                | Display the commit log |
 | `git show`                                | Display the latest commit content |
-| `git reset --soft HEAD^`                                | Cancel the last commit  (the contents intact) |
-| `git reset --hard HEAD^`                                | Cancel the contents and commit of the last commit |
 | `git add .`                                | Register all of the files and directories to index |
 | `git push [remote] [branch]`                                | Submit to commit the local repository to the remote repository |
 | `git push origin master`          | Submit to commit the master of the local repository to the master of the remote repository |
-| `git pull-request`                                | Send a pull request |
-| `git pull-request -m "[comment]" -b defunkt:master -h mislav:feature`           | Commit the file with the message of the pull request |
 | `git merge [branch]`                                | Merge the branch |
 | `git fetch [remote]`                                | Confirm the change of the remote repository |
-| `git pull [remote]`                                | Incorporate a change in the remote repository |
 
 
 ## cherry-pick
@@ -81,18 +70,27 @@ $ open https://github.com/USER_NAME/REPOSITORY_NAME/wiki
 | - | - |
 | `git branch foo`                          | Create a new branch |
 | `git branch -d foo`                       | Deletes a branch |
+| `git branch [branch]`                          | Creating a branch |
+| `git branch -a`                                | Display list of branches |
+| `git branch -r`                                | Display the remote branch |
+| `git branch -d [branch]`                       | Delete the branch |
 | `git switch foo`                          | Switch to a branch |
 | `git switch -c\|--create foo`             | Create and switch to a branch |
 | `git restore foo.js`                      | Undo all changes on the foo.js file |
 | `git checkout foo.js`                     | Undo all changes on the foo.js file |
 | `git checkout foo`                        | Use `git switch` instead |
 | `git checkout -b foo`                     | Use `git switch -c` instead |
+| `git checkout [branch]`                                | Switch the branch |
+| `git checkout -b [branch]`                                | Switching to create a branch |
 | `git merge foo`                           | Merge branch into current branch |
 
 ## Pulling
 | Command | Description |
 | - | - |
 | `git pull --rebase --prune`               | Get latest, rebase any changes not checked in and delete branches that no longer exist | 
+| `git pull-request`                                | Send a pull request |
+| `git pull-request -m "[comment]" -b defunkt:master -h mislav:feature`           | Commit the file with the message of the pull request |
+| `git pull [remote]`                                | Incorporate a change in the remote repository |
 
 ## Staged Changes
 | Command | Description |
@@ -113,6 +111,8 @@ $ open https://github.com/USER_NAME/REPOSITORY_NAME/wiki
 | `git reset 5720fdf`                           | Reset current branch but not working area to commit |
 | `git reset HEAD~1`                            | Reset the current branch but not working area to the previous commit |
 | `git reset --hard 5720fdf`                    | Reset current branch and working area to commit |
+| `git reset --soft HEAD^`                                | Cancel the last commit  (the contents intact) |
+| `git reset --hard HEAD^`                                | Cancel the contents and commit of the last commit |
 | `git commit --amend -m "New message"`         | Change the last commit message |
 | `git commit --fixup 5720fdf -m "New message"` | Merge into the specified commit |
 | `git revert 5720fdf`                          | Revert a commit |
