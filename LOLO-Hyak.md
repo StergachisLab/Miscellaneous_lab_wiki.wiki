@@ -18,7 +18,7 @@ The tape drive seeks to the location of your file (< 2 minutes)
 The tape drive begins streaming your file to the disk cache (> 100MBs for large files)
 As you can see, this is a heavyweight operation and should be avoided when possible. For example, recalling a file simply for appending is almost never a good thing. Instead, we encourage everyone to make "whole file" copies (use the "W" or "-whole-file" flag with rsync). This will replace the earlier version of the file with the new version without triggering a recall from tape. For example, to update your archive of a very important directory from your laptop:
 ```
-   $ rsync -av --whole-file ImportantDir lolo.washington.edu:/archive/hyak/GROUPDIR/
+   $ rsync -av --whole-file ImportantDir lolo.uw.edu:/archive/hyak/GROUPDIR/
 Where GROUPDIR is the name of your Hyak group.
 ```
 
