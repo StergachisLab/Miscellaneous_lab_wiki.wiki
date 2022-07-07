@@ -1,131 +1,23 @@
+## Common commands
+| Command | Description |
+| - | - |
+| `git init`                                | Creating a local repository |
+| `git clone [repository_path] [new repository path]`             | Copy the project from the remote repository |
+| `git clone --depth 1 [repository_path]`                     | Copy the project to get only the latest revision |
+| `git branch [branch]`                                | Creating a branch |
+| `git branch -a`                                | Display list of branches |
+| `git branch -r`                                | Display the remote branch |
+| `git branch -d [branch]`                                | Delete the branch |
+| `git checkout [branch]`                                | Switch the branch |
+| `git checkout -b [branch]`                                | Switching to create a branch |
+| `git diff`                                | Display the differences of changed files |
+| `git status`                                | Display a list of changed files |
+| `git add [filename]`                                | Register files and directories to index |
+| `git add -u`                                | Register the changed files from the file that is has commited to the index |
+| `git add -A`                                | Registered for all the modified file index  (file newly added is not included) |
+| `git add .`                                | Register all of the files and directories to index |
+| `git commit -m "[comment]"`                                | Commit files that have been added to the index |
 
-## init
-
-Creating a local repository
-
-```
-$ git init
-```
-
-## clone
-
-Copy the project from the remote repository
-
-```
-$ git clone [repository_path]
-```
-
-Copy the project by specifying the name of the directory you want to create
-
-```
-$ git clone [repository_path] [new repository_path]
-```
-
-Copy the project to get only the latest revision
-
-```
-$ git clone --depth 1 [repository_path]
-```
-
-## branch
-
-Create branches
-
-```
-$ git branch [branch]
-```
-
-Display a list of branch
-
-```
-$ git branch
-```
-
-Display all branches
-
-```
-$ git branch -a
-```
-
-Display the remote branch
-
-```
-$ git branch -r
-```
-
-Delete the branch
-
-```
-$ git branch -d [branch]
-```
-
-## checkout
-
-Switch the branch
-
-```
-$ git checkout [branch]
-```
-
-Switching to create a branch
-
-```
-$ git checkout -b [branch]
-```
-
-## diff, status
-
-Display the differences of changed files
-
-```
-$ git diff
-```
-
-Display a list of changed files
-
-```
-$ git status
-```
-
-## add
-
-Registration files and directories to index
-
-```
-$ git add [filename]
-```
-
-Register the changed files from the file that it has committed to the index
-
-```
-$ git add -u
-```
-
-Registered for all the modified file index  (file newly added is not included)
-
-```
-$ git add -A
-```
-
-Register all of the files and directories to index
-
-```
-$ git add .
-```
-
-## commit
-
-Commit files that have been added to the index
-
-```
-$ git commit
-```
-
-Commit a file with the commit message
-
-```
-$ git commit -m "[comment]"
-```
 
 Commit to add to all the changed files index  (file newly added is not included)
 
