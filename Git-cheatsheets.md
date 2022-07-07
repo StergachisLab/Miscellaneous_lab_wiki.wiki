@@ -17,97 +17,22 @@
 | `git add -A`                                | Registered for all the modified file index  (file newly added is not included) |
 | `git add .`                                | Register all of the files and directories to index |
 | `git commit -m "[comment]"`                                | Commit files that have been added to the index |
+| `git commit -a`                                | Commit to add to all the changed files index  (file newly added is not included) |
 
+| `git commit --amend`                                | Modify the last commit |
+| `git log`                                | Display the commit log |
+| `git show`                                | Display the latest commit content |
+| `git reset --soft HEAD^`                                | Cancel the last commit  (the contents intact) |
+| `git reset --hard HEAD^`                                | Cancel the contents and commit of the last commit |
+| `git add .`                                | Register all of the files and directories to index |
+| `git push [remote] [branch]`                                | Submit to commit the local repository to the remote repository |
+| `git push origin master`          | Submit to commit the master of the local repository to the master of the remote repository |
+| `git pull-request`                                | Send a pull request |
+| `git pull-request -m "[comment]" -b defunkt:master -h mislav:feature`           | Commit the file with the message of the pull request |
+| `git merge [branch]`                                | Merge the branch |
+| `git fetch [remote]`                                | Confirm the change of the remote repository |
+| `git pull [remote]`                                | Incorporate a change in the remote repository |
 
-Commit to add to all the changed files index  (file newly added is not included)
-
-```
-$ git commit -a
-```
-
-Modify the last commit
-
-```
-$ git commit --amend
-```
-
-## log, show
-
-Display the commit log
-
-```
-$ git log
-```
-
-Display the latest commit content
-
-```
-$ git show
-```
-
-## reset
-
-Cancel the last commit  (the contents intact)
-
-```
-$ git reset --soft HEAD^
-```
-
-Cancel the contents and commit of the last commit
-
-```
-$ git reset --hard HEAD^
-```
-
-## push
-
-Submit to commit the local repository to the remote repository
-
-```
-$ git push [remote] [branch]
-```
-
-Submit to commit the master of the local repository to the master of the remote repository
-
-```
-$ git push origin master
-```
-
-## pull-request
-
-Send a pull request
-
-```
-$ git pull-request
-```
-
-Commit the file with the message of the pull request
-
-```
-$ git pull-request -m "[comment]" -b defunkt:master -h mislav:feature
-```
-
-## merge
-
-Merge the branch
-
-```
-$ git merge [branch]
-```
-
-## fetch, pull
-
-Confirm the change of the remote repository
-
-```
-git fetch [remote]
-```
-
-Incorporate a change in the remote repository
-
-```
-$ git pull [remote]
-```
 
 ## cherry-pick
 
