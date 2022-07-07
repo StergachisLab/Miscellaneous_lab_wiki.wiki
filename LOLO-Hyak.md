@@ -19,9 +19,9 @@ Hyak groups have disk space on lolo  at /archive/hyak/xyz .
 Files on /archive/hyak/xyz should be 100MB or larger. You can use tar to create a single tar file from a directory and then use sftp or scp to copy the tar file to lolo.
 
 Suppose the files that you want to transfer are in the directory mydir. Use below command to tar the files:
-
+```
 tar -cvf mydir.tar mydir
-
+```
 
 
 1. Method 1 sftp
