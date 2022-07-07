@@ -1,6 +1,3 @@
-# Git-Cheat-Sheet
-
-# Git and GitHub command cheat sheet
 
 ## init
 
