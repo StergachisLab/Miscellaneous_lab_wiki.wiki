@@ -20,34 +20,7 @@
 | `git merge [branch]`                                | Merge the branch |
 | `git fetch [remote]`                                | Confirm the change of the remote repository |
 | `git cherry-pick [commit id]`             |Copy the commit of another branch to the current branch |
-| `git browse | open https://github.com/USER_NAME/REPOSITORY_NAME`                                | Open a page of the project of GitHub |
-| `git show`                                | Display the latest commit content |
-| `git show`                                | Display the latest commit content |
-| `git show`                                | Display the latest commit content |
-| `git show`                                | Display the latest commit content |
-
-
-```
-$ 
-```
-
-Open a page of the issues of the project of GitHub
-
-```
-$ git browse -- issues
-```
-```
-$ open https://github.com/USER_NAME/REPOSITORY_NAME/issues
-```
-
-Opening the wiki pages of the project of GitHub
-
-```
-$ git browse -- wiki
-```
-```
-$ open https://github.com/USER_NAME/REPOSITORY_NAME/wiki
-```
+| `open https://github.com/USER_NAME/REPOSITORY_NAME`                    | Open a page of the project of GitHub |
 
 ## Configuration
 | Command | Description |
