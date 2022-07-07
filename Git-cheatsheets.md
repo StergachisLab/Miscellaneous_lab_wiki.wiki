@@ -18,7 +18,6 @@
 | `git add .`                                | Register all of the files and directories to index |
 | `git commit -m "[comment]"`                                | Commit files that have been added to the index |
 | `git commit -a`                                | Commit to add to all the changed files index  (file newly added is not included) |
-
 | `git commit --amend`                                | Modify the last commit |
 | `git log`                                | Display the commit log |
 | `git show`                                | Display the latest commit content |
