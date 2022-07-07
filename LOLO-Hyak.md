@@ -12,12 +12,15 @@ This means it's OK to recall the files associated with a project a few months or
 When interacting with the Archive filesystem it is very important to avoid unnecessarily recalling files from tape. In most cases, opening an archived file requires recalling it from tape. This triggers a sequence of events:
 
 The tape library fetches the appropriate tape and loads it into a tape drive (< 2 minutes)
+
 The tape drive seeks to the location of your file (< 2 minutes)
+
 The tape drive begins streaming your file to the disk cache (> 100MBs for large files)
 As you can see, this is a heavyweight operation and should be avoided when possible. For example, recalling a file simply for appending is almost never a good thing. Instead, we encourage everyone to make "whole file" copies (use the "W" or "-whole-file" flag with rsync). This will replace the earlier version of the file with the new version without triggering a recall from tape. For example, to update your archive of a very important directory from your laptop:
-
+```
    $ rsync -av --whole-file ImportantDir lolo.washington.edu:/archive/hyak/GROUPDIR/
 Where GROUPDIR is the name of your Hyak group.
+```
 
 Anytime you use rsync with the Archive filesystem it is very important to use the "--whole-file" argument to prevent rsync from recalling previous versions of each file from tape for comparison. You can rerun this command anytime you want to update the archive copy. It will not delete any files from the archive and will replace any previously archived versions of files with the updated versions.
 
