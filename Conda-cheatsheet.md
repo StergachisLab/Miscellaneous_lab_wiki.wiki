@@ -12,3 +12,4 @@ And then use mamba to install things:
 ```
 mamba install ...
 ```
+https://github.com/mamba-org/mamba
