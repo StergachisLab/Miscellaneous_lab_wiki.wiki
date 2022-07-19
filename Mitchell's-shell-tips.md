@@ -50,3 +50,13 @@ and then all subsequent calls to
 ssh stergachis
 ```
 won’t require that you login as long as the first session is still open.
+
+# Don't copy data, use `softlinks`
+Lets say there are some subreads in `/mmfs1/gscratch/stergachislab/data/...` that you want to use in your project. Don't copy these files, instead use softlinks. e.g.
+```
+ln -s /mmfs1/gscratch/stergachislab/data/...subreads.bam /path/to/my/project/data/.
+```
+This puts a link to the file in a convenient place for you without copying all the data :)
+
+
+
