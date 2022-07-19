@@ -7,7 +7,7 @@ umask 002
 ### More detailed `squeue` results
 
 ```shell
-alias myq=$'squeue -u $(whoami) -o $\'%A\t%u\t%C\t%m\t%a\t%M\t%p\t%T\t%r\t%j\' --noconvert | column -t'
+ alias myq=$'squeue -u $(whoami) -o $\'%A\t%u\t%C\t%m\t%a\t%M\t%p\t%T\t%r\t%j\t%N\' --noconvert | column -t'
 ```
 
 ## Better history with the up arrow in shell
