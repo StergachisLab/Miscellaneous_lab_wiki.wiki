@@ -56,7 +56,7 @@ Lets say there are some subreads in `/mmfs1/gscratch/stergachislab/data/...` tha
 ```
 ln -s /mmfs1/gscratch/stergachislab/data/...subreads.bam /path/to/my/project/data/.
 ```
-This puts a link to the file in a convenient place for you without copying all the data :)
+This puts a link to the file in a convenient place for you without copying all the data, and you can use these links like regular files with all your programs 😄 !
 
 
 
