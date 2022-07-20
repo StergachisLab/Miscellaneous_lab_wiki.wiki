@@ -58,5 +58,14 @@ ln -s /mmfs1/gscratch/stergachislab/data/...subreads.bam /path/to/my/project/dat
 ```
 This puts a link to the file in a convenient place for you without copying all the data, and you can use these links like regular files with all your programs 😄 !
 
+# Some `Unix` tools I love
+
+- `Starship` is a minimal, blazing fast, and extremely customizable prompt for any shell! [Starship: Cross-Shell Prompt](https://starship.rs/guide/#%F0%9F%9A%80-installation)
+- `lsd`, alias `ls` to `lsd` for a pretty terminal
+- `fd` an simpler/faster version of `find`
+- `ripgrep`/`rg` a faster version of `grep`
+- [A whole lot more](https://github.com/ibraheemdev/modern-unix)
+
+
 
 
