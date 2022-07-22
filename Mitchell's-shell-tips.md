@@ -3,6 +3,10 @@
 ```shell
 umask 002
 ```
+### Using SMRTlink tools 
+```
+PATH=$PATH:/gscratch/stergachislab/install_dir/smrtlink/smrtcmds/bin/
+```
 
 ### More detailed `squeue` results
 
