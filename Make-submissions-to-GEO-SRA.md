@@ -15,8 +15,12 @@ spreadsheet, submit the request to GEO (select 3 years from now to keep it priva
 with a link that you need to click to generate that token. 
 
 They'll provide you with credentials to access their ftp: 
+```
 host address	ftp-private.ncbi.nlm.nih.gov
 username	geoftp
 password	********
-
-After connecting, you must navigate to your personalized upload space, where uploads can be made: cd uploads/[user]@uw.edu_******
+```
+After connecting, you must navigate to your personalized upload space, where uploads can be made: 
+```
+cd uploads/[user]@uw.edu_******
+```
