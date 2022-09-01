@@ -28,25 +28,23 @@ Files deleted from the Archive persist on tape for some time. This is accomplish
 
 Be aware of the quota on the number of files you can store in the Archive: 10,000 files per TB. This works out to an average file size of 100MB If you are using the Archive to store directories containing many small files, consider using tar to combine these files into one big file before transferring them to the Archive. Not only will this help manage your quota, but large files ensure much better tape drive performance, resulting in quicker recall of your data when you need it.
 
-Hyak groups have disk space on lolo at /archive/xyz where xyz is the group name. 
+Stergachis Lab has disk space on lolo at /archive/stergachis-lab where stergachis-lab is our group name. 
 
 * How can I find out what files I have already got on lolo?
 
-Below abc is your userid and xyz is your hyak group.
+Below abc is your userid.
 
 ```
 ssh [abc@lolo.uw.edu](mailto:abc@lolo.uw.edu)
-cd /archive/hyak/xyz/abc 
+cd /archive/stergachis-lab/bakcups/
 ls
 ```
 
 * How can I copy files from hyak to lolo and from lolo to hyak?
 
-Below abc is your userid and xyz is your hyak group.
+Below abc is your userid.
 
-Hyak groups have disk space on lolo  at /archive/hyak/xyz .
-
-Files on /archive/hyak/xyz should be 100MB or larger. You can use tar to create a single tar file from a directory and then use sftp or scp to copy the tar file to lolo.
+Files on /archive/stergachis-lab should be 100MB or larger. You can use tar to create a single tar file from a directory and then use sftp or scp to copy the tar file to lolo.
 
 Suppose the files that you want to transfer are in the directory mydir. Use below command to tar the files:
 ```
@@ -56,11 +54,10 @@ tar -cvf mydir.tar mydir
 
 1. Method 1 sftp
 
-Use below commands from the hyak login node to sftp a tar file from hyak to lolo.
+Use below commands from the hyak login node to sftp a tar file from hyak to lolo (abc is your userid).
 ```
 sftp [abc@lolo.uw.edu](mailto:abc@lolo.uw.edu)
-mkdir /archive/hyak/xyz/abc  (Do this only once.)
-cd /archive/hyak/xyz/abc 
+cd /archive/stergachis-lab 
 put mydir.tar 
 quit
 ```
