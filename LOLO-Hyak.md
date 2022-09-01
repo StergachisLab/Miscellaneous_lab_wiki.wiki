@@ -35,7 +35,7 @@ Stergachis Lab has disk space on lolo at /archive/stergachis-lab where stergachi
 Below abc is your userid.
 
 ```
-ssh [abc@lolo.uw.edu](mailto:abc@lolo.uw.edu)
+ssh abc@lolo.uw.edu
 cd /archive/stergachis-lab/bakcups/
 ls
 ```
@@ -53,12 +53,11 @@ tar -cvf mydir.tar mydir
 
 
 1. Method 1 sftp
-
 Use below commands from the hyak login node to sftp a tar file from hyak to lolo (abc is your userid).
 ```
-sftp [abc@lolo.uw.edu](mailto:abc@lolo.uw.edu)
-cd /archive/stergachis-lab 
-put mydir.tar 
+sftp abc@lolo.uw.edu
+cd /archive/stergachis-lab/[target-directory]
+put /gscratch/stergachislab/[data-folder]/mydir.tar 
 quit
 ```
 If you want to get a file from lolo to hyak then use "get mydir.tar" instead of "put mydir.tar" in above steps.
@@ -69,13 +68,13 @@ If you want to get a file from lolo to hyak then use "get mydir.tar" instead of 
 
 Use below commands from the hyak login node to scp a tar file from hyak to lolo.
 ```
-scp mydir.tar [abc@lolo.uw.edu](mailto:abc@lolo.uw.edu):/archive/hyak/xyz/abc   
+scp /gscratch/stergachislab/[data-directory]/mydir.tar abc@lolo.uw.edu:/archive/stergachis-lab/[target-directory]  
 ```
 
-If you want to get a file from lolo to hyak then use below commands from the hyak login node as shown below (Note the dot at the end):
+If you want to get a file from lolo to hyak then use below commands from the hyak login node as shown below:
 ```
-scp [abc@lolo.uw.edu](mailto:abc@lolo.uw.edu):/archive/hyak/xyz/abc/mydir.tar .
+scp abc@lolo.uw.edu:/archive/stergachis-lab/[data-directory]/mydir.tar /gscratch/stergachislab/[target-directory]/
 ```
 
 * Can I delete files from tape to make more space?
-Yes (but folders have caused trouble)
+Yes
