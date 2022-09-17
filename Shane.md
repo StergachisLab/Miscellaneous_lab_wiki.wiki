@@ -1,4 +1,4 @@
-* .bashrc tips found in ~sjn/.bashrc
+# .bashrc tips found in ~sjn/.bashrc
 ```
 sc() {
   params=""
@@ -11,13 +11,13 @@ sc() {
 sc0() { sc compute; }
 ```
 
-# cluster-wide
+## cluster-wide
 \> sc
 
 ![sc-all](https://user-images.githubusercontent.com/3394262/190870106-042d4cc2-0e31-47ba-8819-41e16d3da9d4.png)
 
 
-# specific to the compute partition
+## specific to the compute partition
 \> sc0
 
 ![sc-compute](https://user-images.githubusercontent.com/3394262/190870114-4ce3d05a-3f42-499e-b111-c058f0cdaf8c.png)
