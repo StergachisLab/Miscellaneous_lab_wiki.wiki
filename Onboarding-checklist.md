@@ -6,7 +6,12 @@
     * recommended links: 
     * https://hyak.uw.edu/docs/setup/ssh/
     * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips#ssh-tips
-* Future proof home dir (optional but highly recommended): https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Dealing-with-the-home-directory-size-limitations
-* lab wiki: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki
-* Optional list of shell tips: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips
+* Share a lab wiki link: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki
+
+## Optional but highly recommended steps 
+* Future proof your home dir to size limitations:
+    * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Dealing-with-the-home-directory-size-limitations
+
+## Optional steps and/or review items
+* List of shell tips: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips
 
