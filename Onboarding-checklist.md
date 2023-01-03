@@ -2,8 +2,7 @@
 * add to GitHub (needed for the wiki even if not computational)
 * add to slack
 * add to hyak
-* set up ssh to hyak
-    * recommended links: 
+* set up ssh to hyak. We recommended following both these links: 
     * https://hyak.uw.edu/docs/setup/ssh/
     * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips#ssh-tips
 * Share a lab wiki link: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki
