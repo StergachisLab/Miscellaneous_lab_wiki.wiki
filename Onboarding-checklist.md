@@ -12,5 +12,6 @@
     * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Dealing-with-the-home-directory-size-limitations
 
 ## Optional steps and/or review items
-* List of shell tips: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips
+* List of shell tips
+    * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips
 
