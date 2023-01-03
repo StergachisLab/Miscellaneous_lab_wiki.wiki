@@ -1,4 +1,5 @@
-# Setting up new lab members 
+# Setting up new lab members
+* Make sure keycard works for the building and for the comp room. 
 * add to GitHub (needed for the wiki even if not computational)
 * add to slack
 * add to hyak
