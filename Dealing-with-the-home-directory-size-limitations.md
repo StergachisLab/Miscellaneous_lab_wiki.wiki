@@ -8,14 +8,12 @@ mkdir -p /mmfs1/gscratch/stergachislab/${USER}
 ```
 Then I recommend make these folders within that directory:
 ```
-.cargo
 .conda
 .config
 .cache
 .ipython
 .jupyter
 .parallel
-.rustup
 .vim
 .vscode-server
 .vscode-R
@@ -32,6 +30,17 @@ Just don't install conda in your home. It defaults there, but you will be much h
 /mmfs1/gscratch/stergachislab/${USER}
 ```
 
+# Rust
+If you install rust you must first follow the instructions here:
+https://www.rust-lang.org/tools/install
+and it will install it in your home dir. If the `.cargo` or `.rustup` directories already exit you may get errors and need to remove them first. 
+
+However, after it is installed it is important to move these two directories out of your home because they will become large!
+```
+.cargo
+.rustup
+```
+And then softlink them back into your home.
 
 
 
