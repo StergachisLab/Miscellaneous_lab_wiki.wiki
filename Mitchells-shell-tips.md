@@ -83,3 +83,44 @@ $ joblimit
 Running Jobs: 65
 Allowed Jobs: 64
 ```
+
+# Making and working with compressed bed files
+Use compression with your bed files! The files will work seamlessly with `bedtools`, `pandas`, `fread`, etc and often compressing and writing is faster than just writing because you are writing a smaller file and writes are very slow. 
+
+To compress use the tool `bgzip` which is part of `htslib` and `bcftools`. It is compatible with all `gzip` tools but it allows for multithreading and indexing. e.g.:
+```
+bgzip -@ 8 fake.bed
+```
+will make `fake.bed.gz` and it will be much smaller. 
+It is actually better to never even make the uncompressed version, an example with fibertools:
+```
+ft extract fake.bam --m6a - | bgzip -@ 8 > m6a.bed.gz
+```
+Furthermore if you make a compressed file with `bgzip` you can index it using `tabix` which can really speed up analysis. e.g.:
+```
+tabix -p bed m6a.bed.gz
+```
+creates the file `m6a.bed.gz.tbi` and then you can do things like
+```
+tabix m6a.bed.gz chr20:20000-40000
+```
+to extract only a specific region you are interested in! 
+
+This allow works with fasta files e.g.:
+```
+bgzip -@ 8 hg38.fa
+```
+results in `hg38.fa.gz` which you can index with:
+```
+samtools faidx hg38.fa.gz
+```
+and then get any region you want with:
+```
+samtools faidx hg38.fa.gz chr20:20000-40000
+```
+
+
+
+
+
+
