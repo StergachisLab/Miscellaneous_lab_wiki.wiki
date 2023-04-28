@@ -106,7 +106,7 @@ tabix m6a.bed.gz chr20:20000-40000
 ```
 to extract only a specific region you are interested in! 
 
-This allow works with fasta files e.g.:
+This aslo works with fasta files e.g.:
 ```
 bgzip -@ 8 hg38.fa
 ```
