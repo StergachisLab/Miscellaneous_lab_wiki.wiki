@@ -6,7 +6,8 @@ Want to load private data into your IGV session without making secret URLs that 
 ```
 ~/.aws/credentials
 ```
-(on windows the credentials file should be placed here: C:\Users\username\.aws\credentials)
+(on windows the credentials file should be placed here: `C:\Users\username\.aws\credentials`)
+
 and then add this information to the file:
 ```
 [default]
