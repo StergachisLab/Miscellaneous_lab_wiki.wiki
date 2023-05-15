@@ -5,8 +5,8 @@
 Want to load private data into your IGV session without making secret URLs that expire? It is actually be very simple! First on your local computer you create a file in this location:
 ```
 ~/.aws/credentials
-``` (on windows the credentials file should be placed here: C:\Users\username\.aws\credentials)
-
+```
+(on windows the credentials file should be placed here: C:\Users\username\.aws\credentials)
 and then add this information to the file:
 ```
 [default]
