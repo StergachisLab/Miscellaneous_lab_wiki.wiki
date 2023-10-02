@@ -36,7 +36,7 @@ Below abc is your userid.
 
 ```
 ssh abc@lolo.uw.edu
-cd /archive/stergachis-lab/bakcups/
+cd /archive/stergachis-lab/backups/
 ls
 ```
 
