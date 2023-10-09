@@ -9,6 +9,7 @@ sc() {
 }
 
 sc0() { sc compute; }
+sc1() { sc ckpt; }
 ```
 
 ## cluster-wide
