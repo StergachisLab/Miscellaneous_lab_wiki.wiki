@@ -13,7 +13,7 @@ sc1() { sc -p compute-ultramem -A stergachislab; }
 sc2() { sc -p ckpt; }
 ```
 
-## cluster-wide
+## cluster-wide on the checkpoint partition
 \> sc2
 
 ![sc-all](https://user-images.githubusercontent.com/3394262/190870106-042d4cc2-0e31-47ba-8819-41e16d3da9d4.png)
