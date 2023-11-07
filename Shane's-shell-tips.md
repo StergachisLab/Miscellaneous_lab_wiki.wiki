@@ -9,11 +9,12 @@ sc() {
 }
 
 sc0() { sc -p compute -A stergachislab; }
-sc1() { sc -p ckpt; }
+sc1() { sc -p compute-ultramem -A stergachislab; }
+sc2() { sc -p ckpt; }
 ```
 
 ## cluster-wide
-\> sc1
+\> sc2
 
 ![sc-all](https://user-images.githubusercontent.com/3394262/190870106-042d4cc2-0e31-47ba-8819-41e16d3da9d4.png)
 
