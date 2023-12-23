@@ -1,6 +1,6 @@
 Use Rclone: 
 
-Install [rclone](https://rclone.org/downloads/)on both klone and on your personal computer:
+Install [rclone](https://rclone.org/downloads/) on both klone and on your personal computer:
 
 ```
 conda install -c conda-forge rclone
@@ -48,7 +48,7 @@ List all files in your drive:
 - rclone ls [name of your configuration:] 
 rclone ls myconfig:
 
-Copy from  my drive to klone -current directory-:
+Copy from  my drive to klone (current directory):
 - rclone copy myconfig:'filename' .    
 
 ```
