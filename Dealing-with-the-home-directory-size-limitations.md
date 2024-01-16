@@ -9,6 +9,7 @@ mkdir -p /mmfs1/gscratch/stergachislab/${USER}
 Then I recommend make these folders within that directory:
 ```
 .apptainer
+.local
 .conda
 .config
 .cache
