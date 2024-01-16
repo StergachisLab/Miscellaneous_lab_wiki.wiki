@@ -22,7 +22,7 @@ Then I recommend make these folders within that directory:
 ```
 Once these folders are made you can link them to your home folder e.g.:
 ```
-ln -s /mmfs1/gscratch/stergachislab/${USER}/.cargo ~/.
+ln -s /mmfs1/gscratch/stergachislab/${USER}/.cache ~/.
 ```
 If these folders already exist in your home first move them to the lab volume then soft link them back as shown above.
 
