@@ -8,6 +8,7 @@ mkdir -p /mmfs1/gscratch/stergachislab/${USER}
 ```
 Then I recommend make these folders within that directory:
 ```
+.apptainer
 .conda
 .config
 .cache
@@ -18,11 +19,11 @@ Then I recommend make these folders within that directory:
 .vscode-server
 .vscode-R
 ```
-Once these folder are made you can link them to your home folder e.g.:
+Once these folders are made you can link them to your home folder e.g.:
 ```
 ln -s /mmfs1/gscratch/stergachislab/${USER}/.cargo ~/.
 ```
-If these folder already exist in your home first move them to the lab volume then soft link them back as shown above.
+If these folders already exist in your home first move them to the lab volume then soft link them back as shown above.
 
 # conda
 Just don't install conda in your home. It defaults there, but you will be much happier if you instead install it here:
@@ -35,12 +36,12 @@ If you install rust you must first follow the instructions here:
 https://www.rust-lang.org/tools/install
 and it will install it in your home dir. If the `.cargo` or `.rustup` directories already exit you may get errors and need to remove them first. 
 
-However, after it is installed it is important to move these two directories out of your home because they will become large!
+However, after it is installed, it is important to move these two directories out of your home because they will become large!
 ```
 .cargo
 .rustup
 ```
-And then softlink them back into your home.
+And then soft link them back into your home.
 
 
 
