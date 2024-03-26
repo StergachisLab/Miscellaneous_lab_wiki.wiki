@@ -3,6 +3,11 @@
 ```shell
 umask 002
 ```
+### Add common tools for the stergachis lab
+```
+export PATH=$PATH:/mmfs1/gscratch/stergachislab/bin
+```
+(this will five you fibertools aka `ft` among others)
 ### Using SMRTlink tools 
 ```
 PATH=$PATH:/gscratch/stergachislab/install_dir/smrtlink/smrtcmds/bin/
