@@ -40,6 +40,9 @@ bq (Barcode Quality): Represents the quality of the barcode sequence.
 np (Number of Passes): Indicates the number of times the polymerase read through the insert, which can be a proxy for read quality in circular consensus sequencing (CCS).
 rq (Read Quality): A value representing the predicted accuracy of the consensus sequence, typically present in CCS reads.
 zm (ZMW Hole Number): A unique identifier for the zero-mode waveguide (ZMW) from which the read originated, which is useful for tracing the read back to its physical origin in the sequencing process.
+rg (Read Group): The RG:Z tag is used to identify the read group to which a read belongs. Read groups are important in sequencing data because they contain reads that share certain characteristics, typically because they were generated in the same run or from the same sample.
+is (Insert size): The is:i tag typically stores the insert size for paired-end reads. The insert size is the length of the fragment between the sequencing adapters, which includes the actual sequenced fragment plus any additional inserted sequence.
+im (Insertion Modifications): While not a standard SAM/BAM tag used universally, based on conventions, im:Z could hypothetically be used to store information about insertion modifications or other custom annotations specific to a sequencing project or analytical workflow.
 ```
 Iso-Seq Specific Tags
 ```
