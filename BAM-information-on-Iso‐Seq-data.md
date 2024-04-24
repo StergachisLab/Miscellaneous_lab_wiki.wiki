@@ -1,0 +1,51 @@
+In the context of BAM files generated from PacBio Iso-Seq (Isoform Sequencing) analysis, the flags in the BAM file header generally do not differ from the standard SAM/BAM flags used across many sequencing technologies. However, each flag is a bitmask that provides information about each read's properties in the context of the sequencing and alignment process.
+
+Here’s a brief overview of the standard SAM/BAM flags that you might encounter in any BAM file, including those from PacBio Iso-Seq:
+
+Commonly Used Flags in SAM/BAM Files:
+
+```
+0x001 (1): Read is paired in sequencing (not relevant for most single-molecule sequencing like PacBio).
+0x002 (2): Read is mapped in a proper pair (also not typically relevant for single-molecule sequencing).
+0x004 (4): Read is unmapped.
+0x008 (8): Mate is unmapped (relevant if paired-end reads are considered).
+0x010 (16): Read is reverse complemented (indicates the read is mapped to the reverse complement of the reference).
+0x020 (32): Mate is reverse complemented.
+0x040 (64): First in pair (for paired-end data).
+0x080 (128): Second in pair.
+0x100 (256): Not primary alignment (the read aligns in more than one location, and this is not the best alignment).
+0x200 (512): Read fails platform/vendor quality checks.
+0x400 (1024): Read is PCR or optical duplicate.
+0x800 (2048): Supplementary alignment (used in split or chimeric alignments).
+```
+
+For PacBio sequencing data, including Iso-Seq data, certain flags are more commonly relevant:
+
+```
+0x004 (4) Unmapped: Important to check as it indicates reads that did not align to the reference genome.
+0x010 (16) Reverse complemented: Indicates the orientation of the read relative to the reference genome, which is particularly relevant given the nature of full-length transcript sequencing.
+0x100 (256) Not primary alignment: This can be quite relevant for transcripts that might map to multiple locations (e.g., due to repetitive elements or similar genes).
+```
+
+For Iso-Seq specifically, where each read is supposed to represent a full-length non-chimeric (FLNC) transcript, you might find flags indicating whether a read is considered a full-length transcript and whether it has passed quality filters (like high accuracy in predicted poly-A tail sites).
+
+PacBio Iso-Seq data, particularly from clustered BAM files, includes specific tags that provide essential information about each read. These tags are useful for understanding the characteristics of the sequenced transcripts, such as their origins, the quality of the sequence, and specific attributes relevant to full-length transcript data.
+
+Here are some of the key tags you might find in a PacBio Iso-Seq clustered BAM file:
+
+Standard PacBio Tags
+```
+bc (Barcode Sequence): This tag contains the sequence of the barcode used, if barcoding was applied during the sequencing preparation. It helps in demultiplexing samples.
+bq (Barcode Quality): Represents the quality of the barcode sequence.
+np (Number of Passes): Indicates the number of times the polymerase read through the insert, which can be a proxy for read quality in circular consensus sequencing (CCS).
+rq (Read Quality): A value representing the predicted accuracy of the consensus sequence, typically present in CCS reads.
+zm (ZMW Hole Number): A unique identifier for the zero-mode waveguide (ZMW) from which the read originated, which is useful for tracing the read back to its physical origin in the sequencing process.
+```
+Iso-Seq Specific Tags
+```
+qf (Quality of FL): Indicates whether a read is considered a high-quality full-length read.
+qs (Start of Sequence): This tag might be used to indicate the starting point of the high-quality segment of the read.
+qe (End of Sequence): Similar to qs, this indicates the end of the high-quality segment.
+cx or GX (Transcript Isoform Annotation): Contains information about the isoform and other annotation details that have been inferred from the clustering and alignment processes.
+mi (Molecule Info): Information about the molecule from which the read was generated, particularly in cases of multiple consensus reads from the same original RNA molecule.
+```
