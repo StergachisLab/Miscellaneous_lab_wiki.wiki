@@ -38,17 +38,25 @@ Standard PacBio Tags
 bc (Barcode Sequence): This tag contains the sequence of the barcode used, if barcoding was applied during the sequencing preparation. It helps in demultiplexing samples.
 bq (Barcode Quality): Represents the quality of the barcode sequence.
 np (Number of Passes): Indicates the number of times the polymerase read through the insert, which can be a proxy for read quality in circular consensus sequencing (CCS).
-rq (Read Quality): A value representing the predicted accuracy of the consensus sequence, typically present in CCS reads.
+rq (Read Quality): A value representing the predicted accuracy of the polished isoform or a consensus sequence, typically present in CCS reads.
 zm (ZMW Hole Number): A unique identifier for the zero-mode waveguide (ZMW) from which the read originated, which is useful for tracing the read back to its physical origin in the sequencing process.
 rg (Read Group): The RG:Z tag is used to identify the read group to which a read belongs. Read groups are important in sequencing data because they contain reads that share certain characteristics, typically because they were generated in the same run or from the same sample.
-is (Insert size): The is:i tag typically stores the insert size for paired-end reads. The insert size is the length of the fragment between the sequencing adapters, which includes the actual sequenced fragment plus any additional inserted sequence.
-im (Insertion Modifications): While not a standard SAM/BAM tag used universally, based on conventions, im:Z could hypothetically be used to store information about insertion modifications or other custom annotations specific to a sequencing project or analytical workflow.
 ```
+
 Iso-Seq Specific Tags
+
 ```
+ic (Input consensus): Number of reads used to generate consensus. If less than is, this means that reads were downsampled when consensus-calling.
+is (Input sequences): Number of reads asssociated with isoform. 
+iz (Max subreads used): Maximum number of subreads used for polishing.
+it (Trimmed): List of barcodes/UMIs clipped during tag. 
+im (Names): List of names of input reads used in generating consensus. 
 qf (Quality of FL): Indicates whether a read is considered a high-quality full-length read.
 qs (Start of Sequence): This tag might be used to indicate the starting point of the high-quality segment of the read.
 qe (End of Sequence): Similar to qs, this indicates the end of the high-quality segment.
 cx or GX (Transcript Isoform Annotation): Contains information about the isoform and other annotation details that have been inferred from the clustering and alignment processes.
 mi (Molecule Info): Information about the molecule from which the read was generated, particularly in cases of multiple consensus reads from the same original RNA molecule.
+
 ```
+
+https://isoseq.how/isoseq-tags.html
