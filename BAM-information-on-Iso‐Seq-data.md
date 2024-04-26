@@ -59,4 +59,9 @@ mi (Molecule Info): Information about the molecule from which the read was gener
 
 ```
 
+Custom Iso-Seq tags that we are integrating onto our bam files:
+```
+
+```
+
 https://isoseq.how/isoseq-tags.html
