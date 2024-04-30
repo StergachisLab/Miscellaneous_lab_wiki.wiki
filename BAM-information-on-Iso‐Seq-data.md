@@ -60,6 +60,7 @@ np (Number of Passes): Indicates the number of times the polymerase read through
 rq (Read Quality): A value representing the predicted accuracy of the polished isoform or a consensus sequence, typically present in CCS reads.
 zm (ZMW Hole Number): A unique identifier for the zero-mode waveguide (ZMW) from which the read originated, which is useful for tracing the read back to its physical origin in the sequencing process.
 rg (Read Group): The RG:Z tag is used to identify the read group to which a read belongs. Read groups are important in sequencing data because they contain reads that share certain characteristics, typically because they were generated in the same run or from the same sample.
+mg (): Added by pbmm2. Stores gap-compressed alignment identity, defined as nM/(nM + nMM + nInsEvents + nDelEvents)
 ```
 
 Iso-Seq Specific Tags
