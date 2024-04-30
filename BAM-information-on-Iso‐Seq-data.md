@@ -59,9 +59,13 @@ mi (Molecule Info): Information about the molecule from which the read was gener
 
 ```
 
-Custom Iso-Seq tags that we are integrating onto our bam files:
+Custom Iso-Seq tags that we are integrating onto our bam files [integrating information from pigeon output file **pigeon_classification.txt**] :
 ```
-
+1- isoform (in)
+6- structural_category (sc)
+7- associAted_gene (gn)
+8- associated_transcript (tn)
+15- subcategory (sb)
 ```
 
 https://isoseq.how/isoseq-tags.html
