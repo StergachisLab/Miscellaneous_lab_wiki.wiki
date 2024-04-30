@@ -63,7 +63,7 @@ Custom Iso-Seq tags that we are integrating onto our bam files [integrating info
 ```
 1- isoform (in)
 6- structural_category (sc)
-7- associAted_gene (gn)
+7- associated_gene (gn)
 8- associated_transcript (tn)
 15- subcategory (sb)
 ```
