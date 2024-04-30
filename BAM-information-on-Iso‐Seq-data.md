@@ -29,7 +29,22 @@ For PacBio sequencing data, including Iso-Seq data, certain flags are more commo
 
 For Iso-Seq specifically, where each read is supposed to represent a full-length non-chimeric (FLNC) transcript, you might find flags indicating whether a read is considered a full-length transcript and whether it has passed quality filters (like high accuracy in predicted poly-A tail sites).
 
+# TAGS
+
 PacBio Iso-Seq data, particularly from clustered BAM files, includes specific tags that provide essential information about each read. These tags are useful for understanding the characteristics of the sequenced transcripts, such as their origins, the quality of the sequence, and specific attributes relevant to full-length transcript data.
+
+Each tag in a BAM file has three main parts:
+
+Tag: A two-character identifier that specifies what kind of data the tag contains. For example, NM indicates the edit distance to the reference.
+Type: A single character that tells you the type of data stored in the tag. Common types include:
+A: character
+i: integer
+f: floating point
+Z: zero-terminated string (used for text strings)
+H: byte array in hexadecimal format
+B: general array (the type of array elements is specified further)
+Value: The actual data of the tag, which can vary in type depending on what the tag is used for.
+
 
 Here are some of the key tags you might find in a PacBio Iso-Seq clustered BAM file:
 
