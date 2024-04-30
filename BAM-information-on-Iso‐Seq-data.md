@@ -36,15 +36,16 @@ PacBio Iso-Seq data, particularly from clustered BAM files, includes specific ta
 Each tag in a BAM file has three main parts:
 
 Tag: A two-character identifier that specifies what kind of data the tag contains. For example, NM indicates the edit distance to the reference.
-Type: A single character that tells you the type of data stored in the tag. Common types include:
-A: character
-i: integer
-f: floating point
-Z: zero-terminated string (used for text strings)
-H: byte array in hexadecimal format
-B: general array (the type of array elements is specified further)
-Value: The actual data of the tag, which can vary in type depending on what the tag is used for.
 
+Type: A single character that tells you the type of data stored in the tag. 
+Common types include:
+A: character 
+i: integer 
+f: floating point 
+Z: zero-terminated string (used for text strings) 
+H: byte array in hexadecimal format 
+B: general array (the type of array elements is specified further) 
+Value: The actual data of the tag, which can vary in type depending on what the tag is used for. 
 
 Here are some of the key tags you might find in a PacBio Iso-Seq clustered BAM file:
 
