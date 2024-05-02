@@ -54,13 +54,56 @@ Here are some of the key tags you might find in a PacBio Iso-Seq clustered BAM f
 
 Standard PacBio Tags
 ```
-bc (Barcode Sequence): This tag contains the sequence of the barcode used, if barcoding was applied during the sequencing preparation. It helps in demultiplexing samples.
-bq (Barcode Quality): Represents the quality of the barcode sequence.
+PL (Platform): Contains 'PacBio'
+PM (Platform model): Contains PacBio instrument series (ASTRO/RS/SEQUEL)
+PU (Platform unit): PacBio movie name
+LB (Well sample name): Contains user-supplie name of the library.
+SM (Bio Sample Name): User-supplied name of the biological sample.
+BC (barcodes): Contains barcode sequences associated with this read group. Not required in all PacBio bam files, but must be provided when the read group ID includes barcode labels. 
+RG (Read Group): Read group ID.
+DS (Description): Semantic information about reads in the group. 
+
+
+pb (PacBio version): version used, captured in header. 
+bc (Barcode Calls/ Barcode Sequence): This tag contains the sequence of the barcode used, if barcoding was applied during the sequencing preparation. It helps in demultiplexing samples (per-ZMW).
+bq (Barcode Quality): Represents the quality of the barcode sequence (per-ZMW).
+bl (barcode sequence): Clipped from leading end.
+bt (Barcode sequence): clipped from trailing end.
+ql (qualities of barcode bases): clipped from leading end, stored as FASTQ string.
+qt (qualities of barcode bases): clipped from trailing end, stored as FASTQ string.
+bx (): Pair of clipped barcode sequence lengths. 
 np (Number of Passes): Indicates the number of times the polymerase read through the insert, which can be a proxy for read quality in circular consensus sequencing (CCS).
 rq (Read Quality): A value representing the predicted accuracy of the polished isoform or a consensus sequence, typically present in CCS reads.
 zm (ZMW Hole Number): A unique identifier for the zero-mode waveguide (ZMW) from which the read originated, which is useful for tracing the read back to its physical origin in the sequencing process.
 rg (Read Group): The RG:Z tag is used to identify the read group to which a read belongs. Read groups are important in sequencing data because they contain reads that share certain characteristics, typically because they were generated in the same run or from the same sample.
-mg (): Added by pbmm2. Stores gap-compressed alignment identity, defined as nM/(nM + nMM + nInsEvents + nDelEvents)
+mg (): Added by pbmm2. Stores gap-compressed alignment identity, defined as nM/(nM + nMM + nInsEvents + nDelEvents).
+ec (Effective coverage): For CCS reads, the average subread coverage across all windows (only in CCS reads).
+sn (Signal to Noise ratio): 4 floats for the average ratio of A,C,G, and T (in that order) over the HQRegion. 
+```
+
+Tags that are reserved for specific keys:
+```
+dq (DeletionQV)
+dt (DeletionTag)
+iq (InsertionQV)
+mq (MergeQV)
+sq (SubstitutionQV)
+st (SubstitutionTag)
+ip (Ipd:Frames/ Ipd:CodecV1)
+pw (PulseWidth:Frames/PulseWidth:CodecV1)
+fi (Forward IPD)
+ri (Reverse IPD)
+fp (Forward PulseWidth(CodecV1)
+rp (Reverse PulseWidth(CodecV1)
+fn (Forward number of complete passes)
+rn (Reverse number of complete passes)
+Mm:Z (Base modifications/methylation)
+MI:B,C (Base modification probabilities)
+sz:A (ZMW classification annotation: normal/control/malformed/sentinel)
+sc:A (scrap region-type annotation: adapter/barcode, LQRegion, filtered)
+cx:i (subread local context flags)
+ac:B,i (Array with 4 counts, detected adapters left/start, missing adapters left/start, detected adapters right/end, missing adapters right/end)
+ma:i (Bitmask storing if andapter is missing on either side of the molecule)
 ```
 
 Iso-Seq Specific Tags
@@ -93,4 +136,5 @@ isoform_noncyclo_counts (sn:i:)
 isoform_cyclo_counts (sc:i:)
 ```
 
+https://pacbiofileformats.readthedocs.io/en/11.0/BAM.html
 https://isoseq.how/isoseq-tags.html
