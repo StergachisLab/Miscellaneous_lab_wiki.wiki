@@ -126,7 +126,7 @@ Custom Iso-Seq tags that we are integrating onto our bam files [integrating info
 ```
 haplotype (HP:i:)
 isoform (in:Z:)
-structural_category (sc:Z:)
+structural_category (st:Z:)
 associated_gene (gn:Z:)
 associated_transcript (tn:Z:)
 subcategory (sb:Z:)
