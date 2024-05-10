@@ -1,9 +1,7 @@
-### ft-pipeline gotchas
-
 
 ***
 __hiphase__
-<pre>Problem: Error occurs when pulling the singularity image as shown below
+<pre>Problem: Error occurs when pulling the singularity image
 Cause: A corrupt singularity image exists in your cache
 Solution: rm -f /mmfs1/home/`whoami`/.local/share/containers/cache/<cache-files></pre>
 
