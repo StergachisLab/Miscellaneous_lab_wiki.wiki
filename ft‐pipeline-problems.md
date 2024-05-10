@@ -1,13 +1,11 @@
-## ft-pipeline gotchas
+### ft-pipeline gotchas
 
 
 ***
-### hiphase
-**Problem**: Error occurs when pulling the singularity image as shown below<br/>
-**Solution**: A corrupt singularity image exists in your cache that needs to be removed<br/>
-       ```
-          rm -f /mmfs1/home/`whoami`/.local/share/containers/cache/
-       ```
+__hiphase__
+<pre>Problem: Error occurs when pulling the singularity image as shown below
+Cause: A corrupt singularity image exists in your cache
+Solution: rm -f /mmfs1/home/`whoami`/.local/share/containers/cache/<cache-files></pre>
 
 > Pulling singularity image docker://google/deepvariant:1.5.0.                                                                                                                                                                                  
 > WorkflowError:                                                                                                                                                                                                                                
@@ -27,6 +25,7 @@
 > go.etcd.io/bbolt.(*Cursor).search(0xc000bfaea8, {0xc00022f250, 0x9, 0x10}, 0x203000?)                                                                                                                                                         
 >        go.etcd.io/bbolt@v1.3.7/cursor.go:274 +0x299                                                                                                                                                                                          
 > go.etcd.io/bbolt.(*Cursor).seek(0xc000bfaea8, {0xc00022f250?, 0x100c000bfae48?, 0x14d20c7807f8?})                                                                                                                                             
->        go.etcd.io/bbolt@v1.3.7/cursor.go:159 +0x36<br/>
->...
+>        go.etcd.io/bbolt@v1.3.7/cursor.go:159 +0x36  
+>...  
 
+***
