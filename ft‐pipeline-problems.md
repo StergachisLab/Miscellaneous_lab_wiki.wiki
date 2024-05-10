@@ -1,6 +1,6 @@
-# ft-pipeline gotchas
+## ft-pipeline gotchas
 
-## hiphase
+### hiphase
 Problem: Errors occur when pulling the singularity image as shown below
 Solution: A corrupt singularity image exists in your cache that needs to be removed
        ```
