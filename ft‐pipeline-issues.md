@@ -1,5 +1,4 @@
 
-***
 __hiphase__
 <pre>Problem: Error occurs when pulling the singularity image
 Cause: A corrupt singularity image exists in your cache
