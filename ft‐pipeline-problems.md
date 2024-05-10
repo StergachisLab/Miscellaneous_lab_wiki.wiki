@@ -3,8 +3,8 @@
 
 ***
 ### hiphase
-<font color="red">Problem:</font> Error occurs when pulling the singularity image as shown below<br/>
-Solution: A corrupt singularity image exists in your cache that needs to be removed<br/>
+**Problem**: Error occurs when pulling the singularity image as shown below<br/>
+**Solution**: A corrupt singularity image exists in your cache that needs to be removed<br/>
        ```
           rm -f /mmfs1/home/`whoami`/.local/share/containers/cache/
        ```
