@@ -1,9 +1,10 @@
 
-__hiphase__
+__o hiphase__
 <pre>Problem: Error occurs when pulling the singularity image
 Cause: A corrupt singularity image exists in your cache
 Solution: rm -f ~/.local/share/containers/cache/*</pre>
 
+> Example Error Details
 > Pulling singularity image docker://google/deepvariant:1.5.0.                                                                                                                                                                                  
 > WorkflowError:                                                                                                                                                                                                                                
 > Failed to pull singularity image from docker://google/deepvariant:1.5.0:                                                                                                                                                                      
