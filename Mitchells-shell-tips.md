@@ -125,7 +125,59 @@ samtools faidx hg38.fa.gz chr20:20000-40000
 ```
 
 
+# Simplify using `tmux`
+I had a conversation about how `tmux` is hard to remember to use, and I generally agree. So, this tip is for people who are struggling to use it consistently. 
 
+So, I make it easy for myself in this way. I have this script in my home directory called `start.sh`, and every time I log into a node for the first time, I run this script.
+```bash
+#!/bin/sh
+
+startDir=$HOME/
+
+if [ $1 == '1' ]; then
+    S="script"
+    cmd='cd '
+    cmd='uptime' #'ssh -A ocelot'
+elif [ $1 == '2' ]; then
+    echo 'exe'
+    S="exe"
+    cmd='uptime' #'ssh -A ocelot'
+elif [ $1 == '3' ]; then
+  echo 'R'
+  S='R'
+  cmd='uptime' #'ssh -A ocelot'
+else
+    S='rand'
+fi
+
+
+# create session with a window called 1 in a detached state
+tmux new -s $S -n one -d
+
+# select the window I want to run stuff in , session S window 0
+tmux select-window -t "$S":1
+# I can them exacute a command in that session like this, C-m acts like a carrige return
+tmux send-keys -t $S:1 "${cmd}" C-m "cd $startDir" C-m
+
+# add new windos and do the same
+tmux new-window  -t "$S":2 -n two
+tmux send-keys -t $S:2 "${cmd}" C-m "cd $startDir" C-m
+
+# add new windos and do the same
+tmux new-window  -t "$S":3 -n three
+tmux send-keys -t $S:3 "${cmd}" C-m "cd $startDir" C-m
+
+
+
+
+tmux select-window -t "$S":0
+# attach the tmux session
+tmux attach -t $S```
+And it sets up a tmux session with three windows on that node called `rand`
+
+I then have this alias set in my `.bashrc` so that if I every lose connection I can always reattach my session by just typing `rand`
+```alias rand="tmux detach-client -s rand; tmux attach -t rand"```
+For me having these shortcuts made it so I use `tmux` 95% of the time instead of 5%. Hope it helps you too!
 
 
 
