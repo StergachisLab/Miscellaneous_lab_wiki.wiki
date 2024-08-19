@@ -172,11 +172,14 @@ tmux send-keys -t $S:3 "${cmd}" C-m "cd $startDir" C-m
 
 tmux select-window -t "$S":0
 # attach the tmux session
-tmux attach -t $S```
+tmux attach -t $S
+```
 And it sets up a tmux session with three windows on that node called `rand`
 
 I then have this alias set in my `.bashrc` so that if I every lose connection I can always reattach my session by just typing `rand`
-```alias rand="tmux detach-client -s rand; tmux attach -t rand"```
+```bash
+alias rand="tmux detach-client -s rand; tmux attach -t rand"
+```
 For me having these shortcuts made it so I use `tmux` 95% of the time instead of 5%. Hope it helps you too!
 
 
