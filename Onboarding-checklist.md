@@ -1,6 +1,5 @@
 # Setting up new lab members
-* Make sure keycard works for the building and for the comp room. 
-* add to GitHub (needed for the wiki even if not computational)
+* Make sure the keycard works for the building and share the lab access code. 
 * add to slack
 * add to hyak
 * set up ssh to hyak. We recommended following both these links: 
