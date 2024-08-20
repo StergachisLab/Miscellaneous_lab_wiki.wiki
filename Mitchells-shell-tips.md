@@ -133,23 +133,7 @@ So, I make it easy for myself in this way. I have this script in my home directo
 #!/bin/sh
 
 startDir=$HOME/
-
-if [ $1 == '1' ]; then
-    S="script"
-    cmd='cd '
-    cmd='uptime' #'ssh -A ocelot'
-elif [ $1 == '2' ]; then
-    echo 'exe'
-    S="exe"
-    cmd='uptime' #'ssh -A ocelot'
-elif [ $1 == '3' ]; then
-  echo 'R'
-  S='R'
-  cmd='uptime' #'ssh -A ocelot'
-else
-    S='rand'
-fi
-
+S='rand'
 
 # create session with a window called 1 in a detached state
 tmux new -s $S -n one -d
