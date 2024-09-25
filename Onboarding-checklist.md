@@ -12,7 +12,7 @@ export PATH=$PATH:/mmfs1/gscratch/stergachislab/bin
 export SNAKEMAKE_CONDA_PREFIX=/mmfs1/gscratch/stergachislab/snakemake-conda-envs
 export APPTAINER_CACHEDIR=/mmfs1/gscratch/stergachislab/snakemake-conda-envs/apptainer-cache
 ```
-* Future proof your `hyak` home directory to size limitations:
+* Future proof your `hyak` home directory from size limitations:
     * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Dealing-with-the-home-directory-size-limitations
 
 ## Optional steps and/or review items
