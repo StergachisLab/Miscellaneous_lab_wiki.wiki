@@ -8,6 +8,7 @@
 * Share a lab wiki link: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki
 * Add the following to your `~/.bashrc`:
     * ```export SNAKEMAKE_CONDA_PREFIX=/mmfs1/gscratch/stergachislab/snakemake-conda-envs```
+    * ```export APPTAINER_CACHEDIR=/mmfs1/gscratch/stergachislab/snakemake-conda-envs/apptainer-cache```
 
 ## Optional but highly recommended steps 
 * Future proof your home dir to size limitations:
