@@ -7,7 +7,8 @@
     * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips#ssh-tips
 * Share a lab wiki link: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki
 * Add the following lines to your `~/.bashrc`:
-    * ```export PATH=$PATH:/mmfs1/gscratch/stergachislab/bin
+```bash
+export PATH=$PATH:/mmfs1/gscratch/stergachislab/bin
 export SNAKEMAKE_CONDA_PREFIX=/mmfs1/gscratch/stergachislab/snakemake-conda-envs
 export APPTAINER_CACHEDIR=/mmfs1/gscratch/stergachislab/snakemake-conda-envs/apptainer-cache
 ```
