@@ -6,7 +6,7 @@
     * https://hyak.uw.edu/docs/setup/ssh/
     * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips#ssh-tips
 * Share a lab wiki link: https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki
-* Add the following lines to your `~/.bashrc`:
+* Add the following lines to your `~/.bashrc` on `hyak`:
 ```bash
 export PATH=$PATH:/mmfs1/gscratch/stergachislab/bin
 export SNAKEMAKE_CONDA_PREFIX=/mmfs1/gscratch/stergachislab/snakemake-conda-envs
