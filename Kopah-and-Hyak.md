@@ -15,7 +15,7 @@
 1. `ssh my-uw-netid@klone.hyak.uw.edu` \# Log into hyak using your uw-netid
 2. `mkdir -p ~/.aws` \# Directory where you will keep your cloud credentials
 3. `cat ~/kopah_smaht` \# Plug in the 2 access key values in step 4 for \<Your Access Key\> and \<Your Secret Key\>.
-4. Create and save file `~/.aws/credentials` with the following content:
+4. Create and save file `~/.aws/credentials` with the following content **:
   ```
   [smaht]
   aws_access_key_id = <Your Access Key>
