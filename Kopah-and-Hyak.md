@@ -42,3 +42,5 @@
 5. `aws s3 ls s3://smaht/ --profile smaht` \# see that your file now exists in Kopah's smaht bucket
 
 ** if you used a different profile name, such as kopah, use that as your value for --profile
+
+Your access keys can work from your local machine too.  You do not need to be logged into hyak in order to interact with Kopah's smaht bucket.
