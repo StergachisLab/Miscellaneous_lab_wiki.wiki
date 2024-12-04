@@ -32,6 +32,7 @@
 6. `chmod -R 600 ~/.aws` \# The files in this dir should only be readable by you
 
 ** note: you can use a different profile name, such as kopah.  When you use aws cli, you will use that profile name with --profile.
+
 <hr/>
 
 ## Interact with Kopah's smaht bucket ##
@@ -44,4 +45,9 @@
 
 ** if you used a different profile name, such as kopah, use that as your value for --profile
 
-Your access keys can work from your local machine too.  You do not need to be logged into hyak in order to interact with Kopah's smaht bucket.
+Your access keys can work from your local machine too. You do not need to be logged into hyak in order to interact with Kopah's smaht bucket.
+
+<hr/>
+
+## Other tools ##
+There are several utilities out there that can take the place of aws cli, some with real advantages.  `rclone` is a very powerful tool that works with many data repositories, not just s3.  `s5cmd` is fast but too buggy for my tastes, whereas `s3cmd` seems more mature.
