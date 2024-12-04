@@ -1,4 +1,4 @@
-## Things needed to work effectively on hyak ##
+## Working effectively on hyak ##
 1. Your home directory is tiny by today's standards, and you will run into problems. Take the time to set up a real workspace by following [these instructions](https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Dealing-with-the-home-directory-size-limitations).
   but replace the directory shown in: `mkdir -p /mmfs1/gscratch/stergachislab/${USER}` with our smaht directory: `mkdir -p /mmfs1/gscratch/smaht/${USER}`.
 
@@ -6,13 +6,14 @@
 
 3. Install aws cli in a new conda environment.  You will be prompted a couple of times; the answer is usually the default (yes).<br/>
 ```conda create -n aws```<br/>
+```conda activate aws```<br/>
 ```conda install conda-forge::awscli```
 
 <hr/>
 
 ## Set up credentials to work with Kopah cloud storage ##
 1. `ssh my-uw-netid@klone.hyak.uw.edu` \# Log into hyak using your uw-netid
-2. `mkdir -p ~/.aws` \# Make the directory to keep your cloud credentials
+2. `mkdir -p ~/.aws` \# Directory where you will keep your cloud credentials
 3. `cat ~/kopah_smaht` \# Plug in the 2 access key values in step 4 for \<Your Access Key\> and \<Your Secret Key\>.
 4. Create and save file `~/.aws/credentials` with the following content:
   ```
@@ -30,7 +31,7 @@
 ```
 6. `chmod -R 600 ~/.aws` \# The files in this dir should only be readable by you
 
-** note: you can use a different profile name, such as kopah.  When you use aws cli, you will use that profile name for --profile.
+** note: you can use a different profile name, such as kopah.  When you use aws cli, you will use that profile name with --profile.
 <hr/>
 
 ## Interact with Kopah's smaht bucket ##
@@ -38,8 +39,8 @@
 2. `aws s3 ls --profile smaht` \# list all buckets that you have access to (should just show 1 bucket named smaht)<br/>
 3. `aws s3 ls s3://smaht/ --profile smaht` \# see what is inside of bucket s3://smaht
 3. `printf "hello world\n" > ok.${USER}.txt` \# create a small file
-4. `aws s3 cp ok.${USER}.txt s3://smaht/ --profile smaht` \# upload it to the smaht bucket
-5. `aws s3 ls s3://smaht/ --profile smaht` \# see that your file now exists in Kopah's smaht bucket
+4. `aws s3 cp ok.${USER}.txt s3://smaht/${USER}/ --profile smaht` \# upload it to the smaht bucket
+5. `aws s3 ls s3://smaht/${USER}/ --profile smaht` \# see that your file now exists on Kopah under smaht/your-uw-netid/
 
 ** if you used a different profile name, such as kopah, use that as your value for --profile
 
