@@ -40,8 +40,8 @@
 2. `aws s3 ls --profile smaht` \# list all buckets that you have access to (should just show 1 bucket named smaht)<br/>
 3. `aws s3 ls s3://smaht/ --profile smaht` \# see what is inside of bucket s3://smaht
 3. `printf "hello world\n" > ok.${USER}.txt` \# create a small file
-4. `aws s3 cp ok.${USER}.txt s3://smaht/${USER}/ --profile smaht` \# upload it to the smaht bucket
-5. `aws s3 ls s3://smaht/${USER}/ --profile smaht` \# see your file on Kopah under smaht/your-uw-netid/
+4. `aws s3 cp ok.${USER}.txt s3://smaht/analysis/${USER}/ --profile smaht` \# upload it to the smaht bucket
+5. `aws s3 ls s3://smaht/analysis/${USER}/ --profile smaht` \# see your file on Kopah under smaht/analysis/your-uw-netid/
 
 ** if you used a different profile name, such as kopah, use that as your value for --profile
 
