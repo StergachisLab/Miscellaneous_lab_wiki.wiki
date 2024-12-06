@@ -15,13 +15,13 @@
 1. `ssh my-uw-netid@klone.hyak.uw.edu` \# Log into hyak using your uw-netid
 2. `mkdir -p ~/.aws` \# Directory where you will keep your cloud credentials
 3. `cat ~/kopah_smaht` \# Plug in the 2 access key values in step 4 for \<Your Access Key\> and \<Your Secret Key\>.
-4. Create and save file `~/.aws/credentials` with the following content **:
+4. Create and save file `~/.aws/credentials` with the following content:
   ```
   [smaht]
   aws_access_key_id = <Your Access Key>
   aws_secret_access_key = <Your Secret Key>
   ```
-5. Create and save file `~/.aws/config` with the following content **:
+5. Create and save file `~/.aws/config` with the following content:
 ```
   [profile smaht]
   region = us-west-2
@@ -30,8 +30,6 @@
   endpoint_url = https://s3.kopah.orci.washington.edu
 ```
 6. `chmod -R 600 ~/.aws` \# The files in this dir should only be readable by you
-
-** note: you can use a different profile name, such as kopah.  When you use aws cli, you will use that profile name with --profile.
 
 <hr/>
 
@@ -42,8 +40,6 @@
 3. `printf "hello world\n" > ok.${USER}.txt` \# create a small file
 4. `aws s3 cp ok.${USER}.txt s3://smaht/analysis/${USER}/ --profile smaht` \# upload it to the smaht bucket
 5. `aws s3 ls s3://smaht/analysis/${USER}/ --profile smaht` \# see your file on Kopah
-
-** if you used a different profile name, such as kopah, use that as your value for --profile
 
 Your access keys can work from your local machine too. You do not need to be logged into hyak in order to interact with Kopah's smaht bucket.
 
