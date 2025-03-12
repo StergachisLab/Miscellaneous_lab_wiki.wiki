@@ -27,7 +27,7 @@
   region = us-west-2
   output = json
 
-  endpoint_url = https://s3.kopah.orci.washington.edu
+  endpoint_url = https://s3.kopah.uw.edu
 ```
 6. `chmod -R 600 ~/.aws` \# The files in this dir should only be readable by you
 
