@@ -42,7 +42,7 @@ end
 # Join job IDs with colons
 set deps = `echo $jobids | tr ' ' ':'`
 
-# Submit waiter job
+# Submit waiter job (alternatively: while(true) loop that sleeps and polls)
 sbatch --wait --dependency=afterok:$deps --wrap "echo 'All chromosome jobs complete.'"
 
 echo "everything is done!"
