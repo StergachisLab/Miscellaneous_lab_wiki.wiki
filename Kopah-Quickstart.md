@@ -69,8 +69,12 @@ Should see:
 
 Other useful:
 
-    rclone lsd k_stergachis_reader:userprod/
-    rclone ls  k_stergachis_reader:userprod/
+## rclone listing commands
+
+- `rclone lsf` — lists **files and directories** at the given level (non-recursive)
+- `rclone lsd` — lists **only directories** at the given level (non-recursive)
+- `rclone ls` — **recursively lists** all files starting at the given level, including file sizes
+
 
 ---
 
