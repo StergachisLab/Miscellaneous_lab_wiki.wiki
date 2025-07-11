@@ -1,4 +1,3 @@
-# Kopah Quickstart
 
 > ⚠️ If a comment starts with `# ***`, it is important and requires your attention.
 
