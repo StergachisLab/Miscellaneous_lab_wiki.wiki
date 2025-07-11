@@ -4,7 +4,7 @@
 
 Kopah is private by default. You can share private data via presigned URLs as described below.  
 You can also make a public bucket or subfolder (not covered here yet).  
-Feel free to improve this document after feedback.
+Examples use Sohny's uwnetid (mhsohny) - replace mhsohny with your uwnetid.
 
 ---
 
@@ -35,7 +35,7 @@ Feel free to improve this document after feedback.
 
 ## Configure rclone
 
-Create `~/.config/rclone/rclone.conf`:
+Create `~/.config/rclone/rclone.conf` (replace `mhsohny` with your uwnetid):
 
     [k_mhsohny]
     type = s3
@@ -51,7 +51,8 @@ Create `~/.config/rclone/rclone.conf`:
     secret_access_key = <find key in ~/kopah_stergachis_reader>
     endpoint = https://s3.kopah.uw.edu
 
-💡 `k_` prefix helps you remember these are Kopah keys.
+💡 `k_` prefix helps you remember these are Kopah keys.<br/>
+💡 You can rename `k_stergachis_reader` to `k_sr` or something else short if you prefer.
 
 ---
 
