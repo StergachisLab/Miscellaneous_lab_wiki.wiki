@@ -141,15 +141,33 @@ For a whole folder:
 
 ## Main bucket layout conventions
 
-Create your main bucket named after your uwnetid & set permissions:
+Create your main bucket named after your uwnetid & set permissions using s3cmd:
 
     rclone copy some-file k_mhsohny:mhsohny/
     s3cmd setacl s3://mhsohny --acl-grant=read:stergachis_reader
 
-Then others can read:
+Then others can read using:
 
     rclone lsf k_stergachis_reader:mhsohny
 
+
+### Configure s3cmd if not done already:
+
+- **s3cmd** is installed at `/usr/bin/s3cmd`  
+  *(Do not download from conda)*.
+
+- You must create a `~/.s3cfg` file for s3cmd to work.
+```
+    [default]
+    host_base = s3.kopah.uw.edu
+    host_bucket = s3.kopah.uw.edu/%(bucket)
+    use_https = True
+    public_url_use_https = True
+    # Login credentials
+    access_key = <find key in ~/kopah_uwnetid>
+    secret_key = <find key in ~/kopah_uwnetid>
+```
+  > ⚠️ Remarkably, it is imperative that the comment line '# Login credentials' is present as shown
 ---
 
 ## List all buckets
