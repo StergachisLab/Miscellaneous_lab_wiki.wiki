@@ -4,7 +4,8 @@
 
 Kopah is private by default. You can share private data via presigned URLs as described below.  
 You can also make a public bucket or subfolder (not covered here yet).  
-Examples use Sohny's uwnetid (mhsohny) - replace mhsohny with your uwnetid.
+
+> ⚠️ Examples use Sohny's uwnetid (mhsohny) - replace mhsohny with your uwnetid.
 
 ---
 
@@ -22,6 +23,7 @@ Examples use Sohny's uwnetid (mhsohny) - replace mhsohny with your uwnetid.
 - [List all buckets](#list-all-buckets)
 - [Check bucket size](#check-bucket-size)
 - [IGV data steps](#igv-data-steps)
+- [Mount directories](#mount-directories)
 
 ---
 
@@ -175,4 +177,63 @@ Then others can read:
 
 ---
 
-Feel free to edit or extend!
+## Mount directories
+
+Modify variables $buckets and $reader near the top of this script and mount directories that you want to access like they live on Klone
+
+```tcsh
+#!/bin/tcsh -ef
+# author : sjn
+
+set buckets = (sjn smaht stergachis userprod)
+set reader = k_stergachis_reader
+
+set opts = "[-u|--unmount]"
+set usage = `echo "$0:t $opts"`
+
+@ do_unmount = 0
+foreach param (`seq 1 $#argv`)
+  set val = $argv[$param]
+  if ( "--help" == "$val" ) then
+    echo "$usage"
+    exit 0
+  else if ( "-u" == "$val" || "--unmount" == "$val" ) then
+    @ do_unmount = 1
+  else
+    printf "Unknown option %s\n\n" $val
+    echo "$usage"
+    exit -1
+  endif
+end
+
+set here = `pwd`
+
+foreach b ($buckets)
+  set target = "$here/mnt.$b"
+  mkdir -p $target
+  @ is_mounted = `mount | awk -v path="$target" '$0 ~ path { found=1 } END { print found }'`
+
+  if ( $do_unmount == 0 ) then # mount
+    if ( $is_mounted != 0 ) then
+      echo "Already mounted: $here/mnt.$b"
+    else
+      rclone mount $reader":"$b $target \
+        --read-only \
+        --daemon \
+        --vfs-cache-mode=off \
+        --dir-cache-time=5m \
+        --attr-timeout=60s \
+        --log-file=$here/rclone.mnt.$b.log \
+        --log-level=INFO
+    endif
+  else # do_unmount
+    if ( $is_mounted != 0 ) then
+      fusermount -u $target
+    endif
+  endif
+end
+
+exit 0
+```
+
+---
