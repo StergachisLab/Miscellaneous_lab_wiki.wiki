@@ -180,7 +180,7 @@ Then others can read using:
 
 ## IGV data steps
 
-1. Create bucket & set permissions (see above).
+1. Create bucket & set permissions (see [above](#main-bucket-layout-conventions)).
 2. Upload data:
 
         rclone copy my-fave.bam k_mhsohny:mhsohny/igv/
