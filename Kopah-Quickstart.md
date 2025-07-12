@@ -1,6 +1,4 @@
 
-> ⚠️ If a comment starts with `# ***`, it is important and requires your attention.
-
 Kopah is private by default. You can share private data via presigned URLs as described below.  
 You can also make a public bucket or subfolder (not covered here yet).  
 
