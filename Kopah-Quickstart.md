@@ -65,8 +65,6 @@ Should see:
     production/
     web/
 
-Other useful:
-
 ## rclone listing commands
 
 - `rclone lsf` — lists **files and directories** at the given level (non-recursive)
