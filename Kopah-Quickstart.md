@@ -96,6 +96,8 @@ Should see:
     rclone copy . k_mhsohny:mhsohny/data/ --include "*.bam"
     rclone copy myfolder/ k_mhsohny:mhsohny/myfolder/
 
+💡 add `--progress --stats=10s` to end of copy command to see upload/download progress.<br/>
+
 ---
 
 ## Delete files and folders
