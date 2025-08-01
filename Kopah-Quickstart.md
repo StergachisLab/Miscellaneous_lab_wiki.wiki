@@ -14,13 +14,13 @@ You can also make a public bucket or subfolder.
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
 - [Copy bam files to Kopah](#copy-bam-files-to-kopah)
 - [Delete files and folders](#delete-files-and-folders)
+- [List all buckets](#list-all-buckets)
+- [Check bucket size](#check-bucket-size)
 - [Copying symlinks](#copying-symlinks)
 - [Configure s3cmd](#configure-s3cmd)
 - [Create a presigned URL](#create-a-presigned-url)
 - [Public bucket/folder](#public-bucketfolder)
 - [Main bucket layout conventions](#main-bucket-layout-conventions)
-- [List all buckets](#list-all-buckets)
-- [Check bucket size](#check-bucket-size)
 - [IGV data steps](#igv-data-steps)
 - [Mount directories](#mount-directories)
 
@@ -111,6 +111,18 @@ Delete one file:
 Delete recursively:
 
     rclone purge k_mhsohny:mhsohny/subfolder2/
+
+---
+
+## List all buckets
+
+    rclone lsd k_mhsohny:
+
+---
+
+## Check bucket size
+
+    rclone size k_mhsohny:mhsohny/
 
 ---
 
@@ -217,18 +229,6 @@ Create your main bucket named after your uwnetid & set permissions using s3cmd:
 Then others can read using:
 
     rclone lsf k_stergachis_reader:mhsohny
-
----
-
-## List all buckets
-
-    rclone lsd k_mhsohny:
-
----
-
-## Check bucket size
-
-    rclone size k_mhsohny:mhsohny/
 
 ---
 
