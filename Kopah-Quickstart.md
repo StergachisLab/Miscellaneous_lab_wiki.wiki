@@ -1,6 +1,6 @@
 
-Kopah is private by default. You can share private data via presigned URLs as described below.  
-You can also make a public bucket or subfolder (not covered here yet).  
+Kopah is private by default. You can share private data via presigned URLs.  
+You can also make a public bucket or subfolder.  
 
 > ⚠️ Examples use Sohny's uwnetid (mhsohny) - replace mhsohny with your uwnetid.
 
@@ -15,7 +15,9 @@ You can also make a public bucket or subfolder (not covered here yet).
 - [Copy bam files to Kopah](#copy-bam-files-to-kopah)
 - [Delete files and folders](#delete-files-and-folders)
 - [Copying symlinks](#copying-symlinks)
+- [Configure s3cmd](#configure-s3cmd)
 - [Create a presigned URL](#create-a-presigned-url)
+- [Public bucket/folder](#public-bucketfolder)
 - [Main bucket layout conventions](#main-bucket-layout-conventions)
 - [List all buckets](#list-all-buckets)
 - [Check bucket size](#check-bucket-size)
@@ -124,32 +126,7 @@ Upload as pseudo-symlinks:
 
 ---
 
-## Create a presigned URL
-
-    rclone link k_mhsohny:mhsohny/web/private/path-to-file.bam
-
-For a whole folder:
-
-    tar -czf everything.tgz <my-directory>
-    rclone copy everything.tgz k_mhsohny:mhsohny/web/private/
-    rm everything.tgz
-    rclone link k_mhsohny:mhsohny/web/private/everything.tgz
-
----
-
-## Main bucket layout conventions
-
-Create your main bucket named after your uwnetid & set permissions using s3cmd:
-
-    rclone copy some-file k_mhsohny:mhsohny/
-    s3cmd setacl s3://mhsohny --acl-grant=read:stergachis_reader
-
-Then others can read using:
-
-    rclone lsf k_stergachis_reader:mhsohny
-
-
-### Configure s3cmd if not done already:
+## Configure s3cmd
 
 - **s3cmd** is installed at `/usr/bin/s3cmd`  
   *(Do not download from conda)*.
@@ -166,6 +143,83 @@ Then others can read using:
     secret_key = <find key in ~/kopah_uwnetid>
 ```
   > ⚠️ Remarkably, it is imperative that the comment line '# Login credentials' is present as shown
+---
+
+## Create a presigned URL
+
+    rclone link k_mhsohny:mhsohny/web/private/path-to-file.bam
+
+For a whole folder:
+
+    tar -czf everything.tgz <my-directory>
+    rclone copy everything.tgz k_mhsohny:mhsohny/web/private/
+    rm everything.tgz
+    rclone link k_mhsohny:mhsohny/web/private/everything.tgz
+
+---
+
+## Public bucket/folder
+
+Kopah is private by default. You can share private data via presigned URLs as described above.  
+You can also make a public bucket or subfolder using an S3 bucket policy.
+
+> ⚠️ Examples use Sohny's uwnetid (mhsohny) — replace `mhsohny` with your uwnetid.
+
+Here's a sample policy that allows public access to:
+- `s3://sjn/web/public/`
+
+There is a distinction between 'get' and 'list'.  In this example, I allow 'get' but not 'list'.
+If I send a hyperlink to a file, someone can see it in their browser.  But, they cannot navigate through my directories.
+
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PublicReadGetObject",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::sjn/web/public/*"
+    },
+    {
+      "Sid": "AllowListForPrivate",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "stergachis_reader"
+      },
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::sjn",
+      "Condition": {
+        "StringLike": {
+          "s3:prefix": "web/private/*"
+        }
+      }
+    }
+  ]
+}
+```
+
+See your current bucket policy:  
+    `s3cmd info k_mhsohny:mhsohny`
+
+Set your bucket policy:  
+    `s3cmd setpolicy public-policy.json s3://mhsohny`
+
+---
+
+## Main bucket layout conventions
+
+Create your main bucket named after your uwnetid & set permissions using s3cmd:
+
+    rclone copy some-file k_mhsohny:mhsohny/
+    s3cmd setacl s3://mhsohny --acl-grant=read:stergachis_reader
+
+Then others can read using:
+
+    rclone lsf k_stergachis_reader:mhsohny
+
 ---
 
 ## List all buckets
