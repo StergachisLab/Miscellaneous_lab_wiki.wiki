@@ -163,8 +163,6 @@ For a whole folder:
 Kopah is private by default. You can share private data via presigned URLs as described above.  
 You can also make a public bucket or subfolder using an S3 bucket policy.
 
-> ⚠️ Examples use Sohny's uwnetid (mhsohny) — replace `mhsohny` with your uwnetid.
-
 Here's a sample policy that allows public access to:
 - `s3://sjn/web/public/`
 
