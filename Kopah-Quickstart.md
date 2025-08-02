@@ -212,7 +212,7 @@ This json file also shows that stergachis_reader can list private content in sjn
 ```
 
 See your current bucket policy:  
-    `s3cmd info k_mhsohny:mhsohny`
+    `s3cmd info s3://mhsohny`
 
 Set your bucket policy:  
     `s3cmd setpolicy public-policy.json s3://mhsohny`
