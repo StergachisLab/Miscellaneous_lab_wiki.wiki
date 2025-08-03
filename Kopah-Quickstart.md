@@ -1,7 +1,4 @@
 
-Kopah is private by default. You can share private data via presigned URLs.  
-You can also make a public bucket or subfolder.  
-
 > ⚠️ Examples use Sohny's uwnetid (mhsohny) - replace mhsohny with your uwnetid.
 
 ---
@@ -13,10 +10,10 @@ You can also make a public bucket or subfolder.
 - [Create your first bucket; add content](#create-your-first-bucket-add-content)
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
 - [Copy bam files to Kopah](#copy-bam-files-to-kopah)
+- [Copying symlinks](#copying-symlinks)
 - [Delete files and folders](#delete-files-and-folders)
 - [List all buckets](#list-all-buckets)
 - [Check bucket size](#check-bucket-size)
-- [Copying symlinks](#copying-symlinks)
 - [Configure s3cmd](#configure-s3cmd)
 - [Create a presigned URL](#create-a-presigned-url)
 - [Public bucket/folder](#public-bucketfolder)
@@ -102,6 +99,18 @@ Should see:
 
 ---
 
+## Copying symlinks
+
+Upload actual files:
+
+    rclone copy -L path-to-klone-symlink k_mhsohny:mhsohny/my-fancy-directory/
+
+Upload as pseudo-symlinks:
+
+    rclone copy path-to-klone-symlink k_mhsohny:mhsohny/dir-with-symlink-files/ --links
+
+---
+
 ## Delete files and folders
 
 Delete one file:
@@ -123,18 +132,6 @@ Delete recursively:
 ## Check bucket size
 
     rclone size k_mhsohny:mhsohny/
-
----
-
-## Copying symlinks
-
-Upload actual files:
-
-    rclone copy -L path-to-klone-symlink k_mhsohny:mhsohny/my-fancy-directory/
-
-Upload as pseudo-symlinks:
-
-    rclone copy path-to-klone-symlink k_mhsohny:mhsohny/dir-with-symlink-files/ --links
 
 ---
 
