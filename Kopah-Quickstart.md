@@ -243,6 +243,8 @@ Then others can read using:
 
         s3cmd setacl "s3://mhsohny/igv/" --acl-grant=read:stergachis_reader --recursive
 
+4. On your local machine, set up credentials for stergachis_reader as your [default] in ~/.aws/credentials.
+
 ---
 
 ## Mount directories
