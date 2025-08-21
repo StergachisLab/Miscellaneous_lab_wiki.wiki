@@ -34,7 +34,7 @@ set jobids = ()
 
 foreach chr (`awk '{ print $1 }' some.fa.fai`)
   set jid = `sbatch --parsable -A stergachislab -p cpu-g2 -J job.$chr \
-    --mem=$mem --time=8:00:00 --ntasks=$threads
+    --mem=$mem --time=8:00:00 --ntasks=$threads \
     --export=ALL,CHR=$chr your_script.tcsh`
   set jobids = ( $jobids $jid )
 end
