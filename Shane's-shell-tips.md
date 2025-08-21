@@ -33,9 +33,10 @@ set threads = 1
 set jobids = ()
 
 foreach chr (`awk '{ print $1 }' some.fa.fai`)
+  set params = "made-up-edification"
   set jid = `sbatch --parsable -A stergachislab -p cpu-g2 -J job.$chr \
     --mem=$mem --time=8:00:00 --ntasks=$threads \
-    --export=ALL,CHR=$chr your_script.tcsh`
+    --export=ALL,CHR=$chr your_script.tcsh $params`
   set jobids = ( $jobids $jid )
 end
 
