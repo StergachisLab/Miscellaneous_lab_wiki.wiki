@@ -250,7 +250,7 @@ Then others can read using:
 
 ## Mount directories
 
-Modify variables $buckets and $reader near the top of this script and mount directories that you want to access like they live on Klone
+Modify variables $buckets and $reader near the top of this script and mount (read-only) directories that you want to access like they live on Klone
 
 ```tcsh
 #!/bin/tcsh -ef
