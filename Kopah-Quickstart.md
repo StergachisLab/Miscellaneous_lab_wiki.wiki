@@ -20,6 +20,7 @@
 - [Main bucket layout conventions](#main-bucket-layout-conventions)
 - [IGV data steps](#igv-data-steps)
 - [Mount directories](#mount-directories)
+- [Space allocations](#space-allocations)
 
 ---
 
@@ -305,5 +306,28 @@ end
 
 exit 0
 ```
+
+---
+
+## Space allocations
+
+We have 300 TB total.  Current allocations and used space for lab-wide accounts.
+
+| User          | Quota  | Used  |
+|---------------|--------|--------|
+| asedeno       | 5TB    | --     |
+| bmallo        | 5TB    | --     |
+| bohaczuk      | 5TB    | --     |
+| mhsohny       | 5TB    | --     |
+| minkinaa      | 5TB    | --     |
+| mvollger      | 5TB    | --     |
+| olivecb       | 5TB    | --     |
+| sjn           | 5TB    | --     |
+| smaht         | 30TB   | 1.4TB  |
+| stergachislab | 100TB  | 30TB   |
+| swansoe       | 5TB    | --     |
+| userprod      | 120TB  | 117TB  |
+| yhhc          | 5TB    | --     |
+
 
 ---
