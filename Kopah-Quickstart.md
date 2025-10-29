@@ -317,18 +317,18 @@ These are the current allocations and space used for lab-wide accounts.
 
 | User          | Quota  | Used  |
 |---------------|--------|--------|
-| asedeno       | 5TB    | --     |
+| asedeno       | 10TB   | --     |
 | bmallo        | 5TB    | --     |
-| bohaczuk      | 5TB    | --     |
-| mhsohny       | 5TB    | --     |
+| bohaczuk      | 2TB    | --     |
+| mhsohny       | 10TB   | --     |
 | minkinaa      | 5TB    | --     |
 | mvollger      | 5TB    | --     |
 | olivecb       | 5TB    | --     |
 | sjn           | 5TB    | --     |
 | smaht         | 30TB   | 1.4TB  |
-| stergachislab | 100TB  | 30TB   |
+| stergachislab | 80TB   | 30TB   |
 | swansoe       | 5TB    | --     |
-| userprod      | 120TB  | 117TB  |
+| userprod      | 133TB  | 117TB  |
 | yhhc          | 5TB    | --     |
 
 
