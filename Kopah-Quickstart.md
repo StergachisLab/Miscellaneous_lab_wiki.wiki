@@ -311,7 +311,7 @@ exit 0
 
 ## Space allocations
 
-We have 300 TB total.  Allocations can change easily through UW-IT.
+We have 300 TB total, though we can/do go over a little.  Allocations can change easily through UW-IT.
 
 These are the current allocations and space used for lab-wide accounts.
 
@@ -328,7 +328,7 @@ These are the current allocations and space used for lab-wide accounts.
 | smaht         | 30TB   | 5TB    |
 | stergachislab | 80TB   | 67TB   |
 | swansoe       | 5TB    | --     |
-| userprod      | 133TB  | 117TB  |
+| userprod      | 143TB  | 120TB  |
 | yhhc          | 5TB    | --     |
 
 
