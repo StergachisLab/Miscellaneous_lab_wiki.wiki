@@ -322,13 +322,13 @@ These are the current allocations and space used for lab-wide accounts.
 | bohaczuk      | 2TB    | --     |
 | mhsohny       | 10TB   | --     |
 | minkinaa      | 5TB    | --     |
-| mvollger      | 5TB    | --     |
+| mvollger      | 14TB   | --     |
 | olivecb       | 5TB    | --     |
 | sjn           | 5TB    | --     |
 | smaht         | 30TB   | 5TB    |
 | stergachislab | 80TB   | 67TB   |
 | swansoe       | 5TB    | --     |
-| userprod      | 143TB  | 120TB  |
+| userprod      | 134TB  | 120TB  |
 | yhhc          | 5TB    | --     |
 
 
