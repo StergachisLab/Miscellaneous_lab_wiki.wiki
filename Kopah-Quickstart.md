@@ -318,6 +318,7 @@ These are the current allocations and space used for lab-wide accounts.
 | User          | Quota  | Used  |
 |---------------|--------|--------|
 | asedeno       | 10TB   | --     |
+| absterga      | 2TB    | --     |
 | bmallo        | 5TB    | --     |
 | bohaczuk      | 2TB    | --     |
 | mhsohny       | 10TB   | --     |
