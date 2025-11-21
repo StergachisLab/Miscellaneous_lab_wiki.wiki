@@ -315,22 +315,22 @@ We have 300 TB total, though we can/do go over a little.  Allocations can change
 
 These are the current allocations and space used for lab-wide accounts.
 
-| User          | Quota  | Used  |
-|---------------|--------|--------|
-| asedeno       | 10TB   | --     |
-| absterga      | 2TB    | --     |
-| bmallo        | 5TB    | --     |
-| bohaczuk      | 2TB    | --     |
-| mhsohny       | 10TB   | --     |
-| minkinaa      | 5TB    | --     |
-| mvollger      | 14TB   | --     |
-| olivecb       | 5TB    | --     |
-| sjn           | 5TB    | --     |
-| smaht         | 30TB   | 5TB    |
-| stergachislab | 80TB   | 67TB   |
-| swansoe       | 5TB    | --     |
-| userprod      | 134TB  | 120TB  |
-| yhhc          | 5TB    | --     |
+| User          |     Quota    |  Used  |
+|---------------|--------------|--------|
+| asedeno       | 10TB/9TiB    |   --   |
+| absterga      | 2TB/1.8TiB   |   --   |
+| bmallo        | 5TB/4.5TiB   |   --   |
+| bohaczuk      | 2TB/1.8TiB   |   --   |
+| mhsohny       | 10TB/9TiB    |   --   |
+| minkinaa      | 5TB/4.5TiB   |   --   |
+| mvollger      | 14TB/12.7TiB |   --   |
+| olivecb       | 5TB/4.5TiB   |   --   |
+| sjn           | 5TB/4.5TiB   |   --   |
+| smaht         | 30TB/27TiB   |  5TiB  |
+| stergachislab | 80TB/72TiB   | 72TiB  |
+| swansoe       | 5TB/4.5TiB   |   --   |
+| userprod      | 134TB/121TiB | 121TiB |
+| yhhc          | 5TB/4.5TiB   |   --   |
 
 
 ---
