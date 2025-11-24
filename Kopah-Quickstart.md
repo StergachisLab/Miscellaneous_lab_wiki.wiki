@@ -136,6 +136,19 @@ Delete recursively:
 
 ---
 
+## Create a presigned URL
+
+    rclone link k_mhsohny:mhsohny/web/private/path-to-file.bam
+
+For a whole folder:
+
+    tar -czf everything.tgz <my-directory>
+    rclone copy everything.tgz k_mhsohny:mhsohny/web/private/
+    rm everything.tgz
+    rclone link k_mhsohny:mhsohny/web/private/everything.tgz
+
+---
+
 ## Configure s3cmd
 
 - **s3cmd** is installed at `/usr/bin/s3cmd`  
@@ -153,19 +166,6 @@ Delete recursively:
     secret_key = <find key in ~/kopah_uwnetid>
 ```
   > ⚠️ Remarkably, it is imperative that the comment line '# Login credentials' is present as shown
----
-
-## Create a presigned URL
-
-    rclone link k_mhsohny:mhsohny/web/private/path-to-file.bam
-
-For a whole folder:
-
-    tar -czf everything.tgz <my-directory>
-    rclone copy everything.tgz k_mhsohny:mhsohny/web/private/
-    rm everything.tgz
-    rclone link k_mhsohny:mhsohny/web/private/everything.tgz
-
 ---
 
 ## Public bucket/folder
