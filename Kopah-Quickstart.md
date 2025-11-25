@@ -219,11 +219,11 @@ Set your bucket policy:
 
 ## Main bucket layout conventions
 
-Create your main bucket named after your uwnetid, set permissions and policy using s3cmd:
+Create your main bucket named after your uwnetid by copying up your first file if needed.
 
     rclone copy myfile.txt k_mhsohny:mhsohny/
 
-Then, configure a policy so that stergachis_reader can read and download data from your bucket.  Create and save policy.json
+Create a policy that allows stergachis_reader to read and download data from your bucket.  Save as policy.json.
 ```json
     {
       "Version": "2012-10-17",
