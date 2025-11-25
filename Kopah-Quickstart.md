@@ -94,7 +94,8 @@ Should see:
 ## Copy bam files to Kopah
 
     rclone copy . k_mhsohny:mhsohny/data/ --include "*.bam"
-    rclone copy myfolder/ k_mhsohny:mhsohny/myfolder/
+    rclone copy -L . k_mhsohny:mhsohny/data/dereferenced-symlinks/ --include "*.bam"
+    rclone copy myfolder/ k_mhsohny:mhsohny/myNewFolder/
 
 💡 add `--progress --stats=10s` to end of copy command to see upload/download progress.<br/>
 
