@@ -219,12 +219,39 @@ Set your bucket policy:
 
 ## Main bucket layout conventions
 
-Create your main bucket named after your uwnetid & set permissions using s3cmd:
+Create your main bucket named after your uwnetid, set permissions and policy using s3cmd:
 
-    rclone copy some-file k_mhsohny:mhsohny/
+    rclone copy myfile.txt k_mhsohny:mhsohny/
+
+Then, configure a policy so that stergachis_reader can read and download data from your bucket.  Create and save policy.json
+```json
+    {
+      "Version": "2012-10-17",
+      "Statement": [
+        {
+          "Sid": "AllowReaderListBucket",
+          "Effect": "Allow",
+          "Principal": { "AWS": "arn:aws:iam:::user/stergachis_reader" },
+          "Action": [
+            "s3:GetObject",
+            "s3:ListBucket"
+          ],
+          "Resource": [
+            "arn:aws:s3:::mhsohny",
+            "arn:aws:s3:::mhsohny/*"
+          ]
+        }
+      ]
+    }
+```
+
+update policy:
+
+    s3cmd setpolicy policy.json s3://mhsohny
     s3cmd setacl s3://mhsohny --acl-grant=read:stergachis_reader
 
-Then others can read using:
+
+Now others can read data in your bucket using k_stergachis_reader:
 
     rclone lsf k_stergachis_reader:mhsohny
 
