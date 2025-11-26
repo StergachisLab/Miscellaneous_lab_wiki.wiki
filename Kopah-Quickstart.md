@@ -358,7 +358,7 @@ These are the current allocations and space used for lab-wide accounts.
 | smaht         | 30TB/27TiB   | 27TiB  |
 | stergachislab | 97TB/88TiB   | 57TiB  |
 | swansoe       | 5TB/4.5TiB   |   --   |
-| userprod      | 134TB/121TiB | 121TiB |
+| userprod      | 139TB/126TiB | 121TiB |
 | yhhc          | 5TB/4.5TiB   |   --   |
 
 
