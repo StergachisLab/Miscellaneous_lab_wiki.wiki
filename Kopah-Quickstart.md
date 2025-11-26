@@ -339,7 +339,7 @@ exit 0
 
 ## Space allocations
 
-We have 300 TB total, though we can/do go over a little.  Allocations can change easily through UW-IT.
+We have 600 TB total.  Allocations can change easily through UW-IT.
 
 These are the current allocations and space used for lab-wide accounts.
 
