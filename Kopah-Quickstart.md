@@ -10,6 +10,7 @@
 - [Create your first bucket; add content](#create-your-first-bucket-add-content)
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
 - [Copy bam files to Kopah](#copy-bam-files-to-kopah)
+- [Write directly to Kopah](#write-directly-to-kopah)
 - [Copying symlinks](#copying-symlinks)
 - [Delete files and folders](#delete-files-and-folders)
 - [List all buckets](#list-all-buckets)
@@ -98,6 +99,15 @@ Should see:
     rclone copy myfolder/ k_mhsohny:mhsohny/myNewFolder/
 
 💡 add `--progress --stats=10s` to end of copy command to see upload/download progress.<br/>
+
+---
+
+## Write directly to Kopah
+
+You can pipe data directly to Kopah without creating a local file.
+
+    echo "hello world!" | rclone rcat k_mhsohny:mhsohny/projects/proj1/ok.txt
+    ./my-script.sh input.bam | rclone rcat k_mhsohny:mhsohny/projects/proj2/output.bam
 
 ---
 
