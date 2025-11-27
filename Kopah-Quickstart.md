@@ -9,7 +9,7 @@
 - [List content on Kopah](#list-content-on-kopah)
 - [Create your first bucket; add content](#create-your-first-bucket-add-content)
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
-- [Copy bam files to Kopah](#copy-bam-files-to-kopah)
+- [Copy files and folders to Kopah](#copy-files-and-folders-to-kopah)
 - [Pipe data directly into Kopah](#pipe-data-directly-into-kopah)
 - [Stream data from Kopah](#stream-data-from-kopah)
 - [Copying symlinks](#copying-symlinks)
@@ -93,7 +93,9 @@ Should see:
 
 ---
 
-## Copy bam files to Kopah
+## Copy files and folders to Kopah
+
+Copy bam files, dereferenced symlinks to bam files, or entire folders to Kopah
 
     rclone copy . k_mhsohny:mhsohny/data/ --include "*.bam"
     rclone copy -L . k_mhsohny:mhsohny/data/dereferenced-symlinks/ --include "*.bam"
