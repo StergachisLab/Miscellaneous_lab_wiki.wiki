@@ -6,7 +6,7 @@
 ## 📑 Table of Contents
 - [Install rclone](#install-rclone)
 - [Configure rclone](#configure-rclone)
-- [Read from Kopah](#read-from-kopah)
+- [List content on Kopah](#list-content-on-kopah)
 - [Create your first bucket; add content](#create-your-first-bucket-add-content)
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
 - [Copy bam files to Kopah](#copy-bam-files-to-kopah)
@@ -57,7 +57,7 @@ Create `~/.config/rclone/rclone.conf` (replace `mhsohny` with your uwnetid):
 
 ---
 
-## Read from Kopah
+## List content on Kopah
 
     rclone lsf k_stergachis_reader:userprod/
 
