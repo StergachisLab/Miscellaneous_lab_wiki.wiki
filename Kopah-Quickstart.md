@@ -10,7 +10,7 @@
 - [Create your first bucket; add content](#create-your-first-bucket-add-content)
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
 - [Copy bam files to Kopah](#copy-bam-files-to-kopah)
-- [Write directly to Kopah](#write-directly-to-kopah)
+- [Pipe data directly into Kopah](#pipe-data-directly-into-kopah)
 - [Stream data from Kopah](#stream-data-from-kopah)
 - [Copying symlinks](#copying-symlinks)
 - [Delete files and folders](#delete-files-and-folders)
@@ -103,7 +103,7 @@ Should see:
 
 ---
 
-## Write directly to Kopah
+## Pipe data directly into Kopah
 
 You can pipe data directly to Kopah without creating a local file.
 
