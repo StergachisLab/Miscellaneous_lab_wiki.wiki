@@ -11,6 +11,7 @@
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
 - [Copy bam files to Kopah](#copy-bam-files-to-kopah)
 - [Write directly to Kopah](#write-directly-to-kopah)
+- [Stream data from Kopah](#stream-data-from-kopah)
 - [Copying symlinks](#copying-symlinks)
 - [Delete files and folders](#delete-files-and-folders)
 - [List all buckets](#list-all-buckets)
@@ -108,6 +109,13 @@ You can pipe data directly to Kopah without creating a local file.
 
     echo "hello world!" | rclone rcat k_mhsohny:mhsohny/projects/proj1/ok.txt
     ./my-script.sh input.bam | rclone rcat k_mhsohny:mhsohny/projects/proj2/output.bam
+
+---
+
+## Stream data from Kopah
+
+    rclone cat k_mhsohny:mhsohny/projects/proj1/ok.txt # prints hello world!
+    rclone cat k_mhsohny:mhsohny/projects/proj2/output.bam | ft validate
 
 ---
 
