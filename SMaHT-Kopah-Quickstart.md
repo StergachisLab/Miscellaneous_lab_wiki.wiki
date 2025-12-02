@@ -1,3 +1,7 @@
+> ⚠️ Examples use Youngjun Kwon's uwnetid (yjkwon5) - replace yjkwon5 with your uwnetid.
+
+---
+
 ## 📑 Table of Contents
 - [Working effectively on hyak](#working-effectively-on-hyak)
 - [Install rclone](#install-rclone)
