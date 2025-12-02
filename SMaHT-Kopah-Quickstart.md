@@ -13,10 +13,6 @@
 - [List all buckets](#list-all-buckets)
 - [Check bucket size](#check-bucket-size)
 - [Create a presigned URL](#create-a-presigned-url)
-- [Configure s3cmd](#configure-s3cmd)
-- [Public bucket/folder](#public-bucketfolder)
-- [Main bucket layout conventions](#main-bucket-layout-conventions)
-- [IGV data steps](#igv-data-steps)
 - [Mount directories](#mount-directories)
 - [Space allocations](#space-allocations)
 
@@ -168,7 +164,8 @@ For a whole folder:
 
 ## Mount directories
 
-Run this script to mount read-only smaht bucket and subfolders on hyak.  unmount bucket by running again with -u option.
+Run /mmfs1/gscratch/smaht/sjn/proj/mount-kopah/mount-kopah.tcsh or copy the script below to modify.
+Run again with -u option to unmount directories.
 
 ```tcsh
 #!/bin/tcsh -ef
