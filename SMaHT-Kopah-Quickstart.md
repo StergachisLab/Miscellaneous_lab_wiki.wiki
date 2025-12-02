@@ -1,4 +1,5 @@
 ## 📑 Table of Contents
+- [Working effectively on hyak](#working-effectively-on-hyak)
 - [Install rclone](#install-rclone)
 - [Configure rclone](#configure-rclone)
 - [List content on Kopah](#list-content-on-kopah)
@@ -18,6 +19,14 @@
 - [IGV data steps](#igv-data-steps)
 - [Mount directories](#mount-directories)
 - [Space allocations](#space-allocations)
+
+
+---
+## Working effectively on hyak ##
+1. Your home directory is tiny by today's standards, and you will run into problems. Take the time to set up a real workspace by following [these instructions](https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Dealing-with-the-home-directory-size-limitations).
+  but replace the directory shown in: `mkdir -p /mmfs1/gscratch/stergachislab/${USER}` with our smaht directory: `mkdir -p /mmfs1/gscratch/smaht/${USER}`.
+
+2. Install conda (miniconda3).  Follow the [installer instructions](https://docs.anaconda.com/miniconda/install/#quick-command-line-install) for Linux.  When you select the install location, choose somewhere other than your home directory (the default).  I would choose: /mmfs1/gscratch/smaht/${USER}/tools/miniconda3
 
 ---
 
