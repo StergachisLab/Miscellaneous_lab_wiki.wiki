@@ -57,7 +57,7 @@ Create `~/.config/rclone/rclone.conf`
     endpoint = https://s3.kopah.uw.edu
 
 💡 `k_` prefix helps you remember these are Kopah keys.<br/>
-💡 You can rename `k_smaht_reader` to `k_sr` or something else short if you prefer.
+💡 You can rename `k_smaht_reader` to `k_sr` or something else short if you prefer.<br/>
 💡 You may not yet have ~/kopah_smaht_reader but we can get those for you.
 
 ---
@@ -235,7 +235,7 @@ We have 180 TB total which can increase.
 
 | User          |     Quota    |  Used  |
 |---------------|--------------|--------|
-| smaht         | 180TB/163TiB | 57TiB  |
+| smaht         | 180TB/163TiB | 60TiB  |
 
 
 ---
