@@ -62,7 +62,7 @@ Create `~/.config/rclone/rclone.conf`
 
 ---
 
-## List content on Kopah under bucket 'smaht'
+## List content on Kopah
 
     rclone lsf k_smaht:smaht/
 
@@ -75,7 +75,9 @@ Create `~/.config/rclone/rclone.conf`
 
 ---
 
-## Copy up your first content; create your first folder (using yjkwon5 as our example person)
+## Create your first bucket; add content
+
+    (using yjkwon5 as our example person)
 
     echo "hello world" > hello.txt
     rclone copy hello.txt k_smaht:smaht/analysis/yjkwon5/
