@@ -54,6 +54,7 @@ Create `~/.config/rclone/rclone.conf`
 
 💡 `k_` prefix helps you remember these are Kopah keys.<br/>
 💡 You can rename `k_smaht_reader` to `k_sr` or something else short if you prefer.
+💡 You may not yet have ~/kopah_smaht_reader but we can get those for you.
 
 ---
 
