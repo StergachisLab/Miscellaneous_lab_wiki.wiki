@@ -158,6 +158,8 @@ Delete recursively:
 
 ## Create a presigned URL
 
+Create a hyperlink to private data that expires:
+
     rclone link k_smaht:smaht/data/hic/SMaHT_001/lib_208871_sample_1676947_S1_L008_R2_001.fastq.gz
 
 For a whole folder:
