@@ -123,7 +123,7 @@ You can pipe data directly to Kopah without creating a local file.
 
 ## Copying symlinks
 
-Upload actual files:
+Upload actual (dereferenced) files:
 
     rclone copy -L path-to-klone-symlink k_mhsohny:mhsohny/my-fancy-directory/
 
