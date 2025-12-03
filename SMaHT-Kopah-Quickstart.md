@@ -45,8 +45,8 @@ Create `~/.config/rclone/rclone.conf`
     [k_smaht]
     type = s3
     provider = Ceph
-    access_key_id = <find key in ~/kopah_uwnetid>
-    secret_access_key = <find key in ~/kopah_uwnetid>
+    access_key_id = <find key in ~/kopah_smaht>
+    secret_access_key = <find key in ~/kopah_smaht>
     endpoint = https://s3.kopah.uw.edu
 
     [k_smaht_reader]
