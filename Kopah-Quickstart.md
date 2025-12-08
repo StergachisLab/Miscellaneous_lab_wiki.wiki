@@ -339,7 +339,10 @@ foreach b ($buckets)
       rclone mount $reader":"$b $target \
         --read-only \
         --daemon \
-        --vfs-cache-mode=off \
+        --vfs-cache-mode full \
+        --vfs-cache-max-size 100G \
+        --vfs-read-chunk-size 64M \
+        --vfs-read-chunk-size-limit 1G
         --dir-cache-time=5m \
         --attr-timeout=60s \
         --log-file=$here/rclone.mnt.$b.log \
