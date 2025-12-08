@@ -173,66 +173,18 @@ For a whole folder:
 
 ## Mount directories
 
-Run /mmfs1/gscratch/smaht/sjn/proj/mount-kopah/mount-kopah.tcsh or copy the script below to modify.
-Run again with -u option to unmount directories.
+Put in your ~/.bashrc
+    export PATH=${PATH}:/mmfs1/gscratch/smaht/bin
 
-```tcsh
-#!/bin/tcsh -ef
-# author : sjn
+Then, mount or unmount Kopah smaht bucket (in cwd):
 
-set buckets = (smaht)
-set reader = k_smaht
+    mount-kopah
+    unmount-kopah
 
-set opts = "[-u|--unmount]"
-set usage = `echo "$0:t $opts"`
+You can add a directory to specify where to mount/unmount (great for cluster work, shown later):
 
-@ do_unmount = 0
-foreach param (`seq 1 $#argv`)
-  set val = $argv[$param]
-  if ( "--help" == "$val" ) then
-    echo "$usage"
-    exit 0
-  else if ( "-u" == "$val" || "--unmount" == "$val" ) then
-    @ do_unmount = 1
-  else
-    printf "Unknown option %s\n\n" $val
-    echo "$usage"
-    exit -1
-  endif
-end
-
-set here = `pwd`
-
-foreach b ($buckets)
-  set target = "$here/mnt.$b"
-  mkdir -p $target
-  @ is_mounted = `mount | awk -v path="$target" '$0 ~ path { found=1 } END { print found }'`
-
-  if ( $do_unmount == 0 ) then # mount
-    if ( $is_mounted != 0 ) then
-      echo "Already mounted: $here/mnt.$b"
-    else
-      rclone mount $reader":"$b $target \
-        --read-only \
-        --daemon \
-        --vfs-cache-mode full \
-        --vfs-cache-max-size 100G \
-        --vfs-read-chunk-size 64M \
-        --vfs-read-chunk-size-limit 1G
-        --dir-cache-time=5m \
-        --attr-timeout=60s \
-        --log-file=$here/rclone.mnt.$b.log \
-        --log-level=INFO
-    endif
-  else # do_unmount
-    if ( $is_mounted != 0 ) then
-      fusermount -u $target
-    endif
-  endif
-end
-
-exit 0
-```
+    mount-kopah proj5
+    unmount-kopah proj5
 
 ---
 
