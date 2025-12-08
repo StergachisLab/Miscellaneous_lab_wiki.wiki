@@ -242,7 +242,7 @@ We have 180 TB total which can increase.
 
 | User          |     Quota    |  Used  |
 |---------------|--------------|--------|
-| smaht         | 180TB/163TiB | 62TiB  |
+| smaht         | 230TB/209TiB | 125TiB |
 
 
 ---
