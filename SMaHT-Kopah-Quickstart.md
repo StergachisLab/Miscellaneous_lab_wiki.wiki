@@ -6,6 +6,7 @@
 - [Working effectively on hyak](#working-effectively-on-hyak)
 - [Install rclone](#install-rclone)
 - [Configure rclone](#configure-rclone)
+- [Interface to download data](#interface-to-download-data)
 - [List content on Kopah](#list-content-on-kopah)
 - [Create your first bucket; add content](#create-your-first-bucket-add-content)
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
@@ -59,6 +60,12 @@ Create `~/.config/rclone/rclone.conf`
 💡 `k_` prefix helps you remember these are Kopah keys.<br/>
 💡 You can rename `k_smaht_reader` to `k_sr` or something else short if you prefer.<br/>
 💡 You may not yet have ~/kopah_smaht_reader but we can get those for you.
+
+---
+
+## Interface to download data
+
+Go to https://s3.kopah.uw.edu/smaht/index.html
 
 ---
 
