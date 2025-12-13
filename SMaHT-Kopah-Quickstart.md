@@ -6,7 +6,7 @@
 - [Working effectively on hyak](#working-effectively-on-hyak)
 - [Install rclone](#install-rclone)
 - [Configure rclone](#configure-rclone)
-- [Interface to download data](#interface-to-download-data)
+- [Interface to download Kopah data](#interface-to-download-kopah-data)
 - [List content on Kopah](#list-content-on-kopah)
 - [Create your first bucket; add content](#create-your-first-bucket-add-content)
 - [Copy data from Kopah to your cwd](#copy-data-from-kopah-to-your-cwd)
@@ -23,7 +23,9 @@
 
 
 ---
-## Working effectively on hyak ##
+
+<a name="working-effectively-on-hyak"></a>
+## 🟣 Working effectively on hyak ##
 1. Your home directory is tiny by today's standards, and you will run into problems. Take the time to set up a real workspace by following [these instructions](https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Dealing-with-the-home-directory-size-limitations).
   but replace the directory shown in: `mkdir -p /mmfs1/gscratch/stergachislab/${USER}` with our smaht directory: `mkdir -p /mmfs1/gscratch/smaht/${USER}`.
 
@@ -31,7 +33,8 @@
 
 ---
 
-## Install rclone
+<a name="install-rclone"></a>
+## 🟣 Install rclone
 
     conda create -n rclone
     conda activate rclone
@@ -39,7 +42,8 @@
 
 ---
 
-## Configure rclone
+<a name="configure-rclone"></a>
+## 🟣 Configure rclone
 
 Create `~/.config/rclone/rclone.conf`
 
@@ -63,17 +67,19 @@ Create `~/.config/rclone/rclone.conf`
 
 ---
 
-## Interface to download data
+<a name="interface-to-download-kopah-data"></a>
+## 🔵 Interface to download Kopah data
 
-Go to https://s3.kopah.uw.edu/smaht/index.html
+Find and download data: https://s3.kopah.uw.edu/smaht/index.html
 
 ---
 
-## List content on Kopah
+<a name="list-content-on-kopah"></a>
+## 🟢 List content on Kopah
 
     rclone lsf k_smaht:smaht/
 
-## rclone listing commands
+### rclone listing commands
 
 - `rclone lsf` — lists **files and directories** at the given level (non-recursive)
 - `rclone lsd` — lists **only directories** at the given level (non-recursive)
@@ -82,7 +88,8 @@ Go to https://s3.kopah.uw.edu/smaht/index.html
 
 ---
 
-## Create your first bucket; add content
+<a name="create-your-first-bucket-add-content"></a>
+## 🟢 Create your first bucket; add content
 
     (using yjkwon5 as our example person)
 
@@ -92,14 +99,16 @@ Go to https://s3.kopah.uw.edu/smaht/index.html
 
 ---
 
-## Copy data from Kopah to your cwd
+<a name="copy-data-from-kopah-to-your-cwd"></a>
+## 🟢 Copy data from Kopah to your cwd
 
     rm hello.txt # verify nothing local
     rclone copy k_smaht:smaht/analysis/yjkwon5 .
 
 ---
 
-## Copy files and folders to Kopah
+<a name="copy-files-and-folders-to-Kopah"></a>
+## 🟢 Copy files and folders to Kopah
 
 Copy bam files, dereferenced symlinks to bam files, or entire folders to Kopah
 
@@ -111,7 +120,8 @@ Copy bam files, dereferenced symlinks to bam files, or entire folders to Kopah
 
 ---
 
-## Pipe data directly into Kopah
+<a name="pipe-data-directly-into-kopah"></a>
+## 🟢 Pipe data directly into Kopah
 
 You can pipe data directly to Kopah without creating a local file.
 
@@ -120,14 +130,16 @@ You can pipe data directly to Kopah without creating a local file.
 
 ---
 
-## Stream data from Kopah
+<a name="stream-data-from-kopah"></a>
+## 🟢 Stream data from Kopah
 
     rclone cat k_smaht:smaht/analysis/yjkwon5/proj1/ok.txt # prints hello world!
     rclone cat k_smaht:smaht/analysis/yjkwon5/proj2/output.bam | ft validate
 
 ---
 
-## Copying symlinks
+<a name="copying-symlinks"></a>
+## 🟢 Copying symlinks
 
 Upload actual (dereferenced) files:
 
@@ -139,7 +151,8 @@ Upload as pseudo-symlinks:
 
 ---
 
-## Delete files and folders
+<a name="delete-files-and-folders"></a>
+## 🟢 Delete files and folders
 
 Delete one file:
 
@@ -151,20 +164,23 @@ Delete recursively:
 
 ---
 
-## List all buckets
+<a name="list-all-buckets"></a>
+## 🟢 List all buckets
 
     rclone lsd k_smaht:
 
 ---
 
-## Check bucket or dir size
+<a name="check-bucket-or-dir-size"></a>
+## 🟢 Check bucket or dir size
 
     rclone size k_smaht:smaht/
     rclone size k_smaht:smaht/analysis/yjkwon5/
 
 ---
 
-## Create a presigned URL
+<a name="create-a-presigned-url"></a>
+## 🟢 Create a presigned URL
 
 Create a hyperlink to private data that expires:
 
@@ -179,7 +195,8 @@ For a whole folder:
 
 ---
 
-## Mount directories
+<a name="mount-directories"></a>
+## 🟢 Mount directories
 
 Put in your ~/.bashrc
 
@@ -197,7 +214,8 @@ You can add a directory to specify where to mount/unmount:
 
 ---
 
-## Space allocations
+<a name="space-allocations"></a>
+## 🟢 Space allocations
 
 Capacity can increase.
 
