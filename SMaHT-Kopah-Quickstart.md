@@ -102,8 +102,8 @@ Find and download data: https://s3.kopah.uw.edu/smaht/index.html
 <a name="copy-data-from-kopah-to-your-cwd"></a>
 ## 🟢 Copy data from Kopah to your cwd
 
-    rm hello.txt # verify nothing local
-    rclone copy k_smaht:smaht/analysis/yjkwon5 .
+    rm -f hello.txt # verify nothing local
+    rclone copy k_smaht:smaht/analysis/yjkwon5/hello.txt .
 
 ---
 
