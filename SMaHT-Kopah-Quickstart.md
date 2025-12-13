@@ -215,7 +215,7 @@ You can add a directory to specify where to mount/unmount:
 ---
 
 <a name="space-allocations"></a>
-## 🟢 Space allocations
+## 🔵 Space allocations
 
 Capacity can increase.
 
