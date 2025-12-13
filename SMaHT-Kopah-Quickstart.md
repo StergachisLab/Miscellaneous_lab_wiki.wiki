@@ -198,7 +198,7 @@ For a whole folder:
 <a name="mount-directories"></a>
 ## 🟢 Mount directories
 
-Put in your ~/.bashrc
+Put in your ~/.bashrc (then start a new terminal)
 
     export PATH=${PATH}:/mmfs1/gscratch/smaht/bin
 
