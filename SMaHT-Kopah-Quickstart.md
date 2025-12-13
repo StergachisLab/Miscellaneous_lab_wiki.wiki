@@ -199,7 +199,7 @@ You can add a directory to specify where to mount/unmount:
 
 ## Space allocations
 
-We have 230 TB total which can increase.
+Capacity can increase.
 
 | User          |     Quota    |  Used  |
 |---------------|--------------|--------|
