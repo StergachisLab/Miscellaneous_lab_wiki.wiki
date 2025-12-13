@@ -16,7 +16,7 @@
 - [Copying symlinks](#copying-symlinks)
 - [Delete files and folders](#delete-files-and-folders)
 - [List all buckets](#list-all-buckets)
-- [Check bucket size](#check-bucket-size)
+- [Check bucket or dir size](#check-bucket-or-dir-size)
 - [Create a presigned URL](#create-a-presigned-url)
 - [Mount directories](#mount-directories)
 - [Space allocations](#space-allocations)
@@ -157,9 +157,10 @@ Delete recursively:
 
 ---
 
-## Check bucket size
+## Check bucket or dir size
 
     rclone size k_smaht:smaht/
+    rclone size k_smaht:smaht/analysis/yjkwon5/
 
 ---
 
@@ -181,6 +182,7 @@ For a whole folder:
 ## Mount directories
 
 Put in your ~/.bashrc
+
     export PATH=${PATH}:/mmfs1/gscratch/smaht/bin
 
 Then, mount or unmount Kopah smaht bucket (in cwd):
@@ -188,7 +190,7 @@ Then, mount or unmount Kopah smaht bucket (in cwd):
     mount-kopah
     unmount-kopah
 
-You can add a directory to specify where to mount/unmount (great for cluster work, shown later):
+You can add a directory to specify where to mount/unmount:
 
     mount-kopah proj5
     unmount-kopah proj5
@@ -197,7 +199,7 @@ You can add a directory to specify where to mount/unmount (great for cluster wor
 
 ## Space allocations
 
-We have 180 TB total which can increase.
+We have 230 TB total which can increase.
 
 | User          |     Quota    |  Used  |
 |---------------|--------------|--------|
