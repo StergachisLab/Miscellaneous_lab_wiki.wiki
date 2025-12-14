@@ -202,7 +202,7 @@ Put in your ~/.bashrc (then start a new terminal)
 
     export PATH=${PATH}:/mmfs1/gscratch/smaht/bin
 
-Then, mount or unmount Kopah smaht bucket (in cwd):
+Mount or unmount Kopah smaht bucket (in cwd):
 
     mount-kopah
     unmount-kopah
