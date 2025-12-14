@@ -15,7 +15,7 @@
 - [Copying symlinks](#copying-symlinks)
 - [Delete files and folders](#delete-files-and-folders)
 - [List all buckets](#list-all-buckets)
-- [Check bucket size](#check-bucket-size)
+- [Check bucket or dir size](#check-bucket-or-dir-size)
 - [Create a presigned URL](#create-a-presigned-url)
 - [Configure s3cmd](#configure-s3cmd)
 - [Public bucket/folder](#public-bucketfolder)
@@ -26,7 +26,8 @@
 
 ---
 
-## Install rclone
+<a name="install-rclone"></a>
+## 🟣 Install rclone
 
     conda create -n rclone
     conda activate rclone
@@ -34,7 +35,8 @@
 
 ---
 
-## Configure rclone
+<a name="configure-rclone"></a>
+## 🟣 Configure rclone
 
 Create `~/.config/rclone/rclone.conf` (replace `mhsohny` with your uwnetid):
 
@@ -57,7 +59,8 @@ Create `~/.config/rclone/rclone.conf` (replace `mhsohny` with your uwnetid):
 
 ---
 
-## List content on Kopah
+<a name="list-content-on-kopah"></a>
+## 🟢 List content on Kopah
 
     rclone lsf k_stergachis_reader:userprod/
 
@@ -67,7 +70,7 @@ Should see:
     production/
     web/
 
-## rclone listing commands
+### rclone listing commands
 
 - `rclone lsf` — lists **files and directories** at the given level (non-recursive)
 - `rclone lsd` — lists **only directories** at the given level (non-recursive)
@@ -76,7 +79,8 @@ Should see:
 
 ---
 
-## Create your first bucket; add content
+<a name="create-your-first-bucket-add-content"></a>
+## 🟢 Create your first bucket; add content
 
     echo "hello world" > hello.txt
     echo "bye world" > bye.txt
@@ -86,14 +90,16 @@ Should see:
 
 ---
 
-## Copy data from Kopah to your cwd
+<a name="copy-data-from-kopah-to-your-cwd"></a>
+## 🟢 Copy data from Kopah to your cwd
 
-    rm hello.txt
+    rm -f hello.txt # verify nothing local
     rclone copy k_mhsohny:mhsohny/hello.txt .
 
 ---
 
-## Copy files and folders to Kopah
+<a name="copy-files-and-folders-to-Kopah"></a>
+## 🟢 Copy files and folders to Kopah
 
 Copy bam files, dereferenced symlinks to bam files, or entire folders to Kopah
 
@@ -105,7 +111,8 @@ Copy bam files, dereferenced symlinks to bam files, or entire folders to Kopah
 
 ---
 
-## Pipe data directly into Kopah
+<a name="pipe-data-directly-into-kopah"></a>
+## 🟢 Pipe data directly into Kopah
 
 You can pipe data directly to Kopah without creating a local file.
 
@@ -114,14 +121,16 @@ You can pipe data directly to Kopah without creating a local file.
 
 ---
 
-## Stream data from Kopah
+<a name="stream-data-from-kopah"></a>
+## 🟢 Stream data from Kopah
 
     rclone cat k_mhsohny:mhsohny/projects/proj1/ok.txt # prints hello world!
     rclone cat k_mhsohny:mhsohny/projects/proj2/output.bam | ft validate
 
 ---
 
-## Copying symlinks
+<a name="copying-symlinks"></a>
+## 🟢 Copying symlinks
 
 Upload actual (dereferenced) files:
 
@@ -133,7 +142,8 @@ Upload as pseudo-symlinks:
 
 ---
 
-## Delete files and folders
+<a name="delete-files-and-folders"></a>
+## 🟢 Delete files and folders
 
 Delete one file:
 
@@ -145,19 +155,23 @@ Delete recursively:
 
 ---
 
-## List all buckets
+<a name="list-all-buckets"></a>
+## 🟢 List all buckets
 
     rclone lsd k_mhsohny:
 
 ---
 
-## Check bucket size
+
+<a name="check-bucket-or-dir-size"></a>
+## 🟢 Check bucket or dir size
 
     rclone size k_mhsohny:mhsohny/
 
 ---
 
-## Create a presigned URL
+<a name="create-a-presigned-url"></a>
+## 🟢 Create a presigned URL
 
     rclone link k_mhsohny:mhsohny/web/private/path-to-file.bam
 
@@ -170,7 +184,8 @@ For a whole folder:
 
 ---
 
-## Configure s3cmd
+<a name="configure-s3cmd"></a>
+## 🟣 Configure s3cmd
 
 - **s3cmd** is installed at `/usr/bin/s3cmd`  
   *(Do not download from conda)*.
@@ -189,7 +204,8 @@ For a whole folder:
   > ⚠️ Remarkably, it is imperative that the comment line '# Login credentials' is present as shown
 ---
 
-## Public bucket/folder
+<a name="public-bucketfolder"></a>
+## 🟣 Public bucket/folder
 
 Kopah is private by default. You can share private data via presigned URLs as described above.  
 You can also make a public bucket or subfolder using an S3 bucket policy.
@@ -238,7 +254,8 @@ Set your bucket policy:
 
 ---
 
-## Main bucket layout conventions
+<a name="main-bucket-layout-conventions"></a>
+## 🟣 Main bucket layout conventions
 
 Create your main bucket named after your uwnetid by copying up your first file if needed.
 
@@ -278,7 +295,8 @@ Now others can read data in your bucket using k_stergachis_reader:
 
 ---
 
-## IGV data steps
+<a name="igv-data-steps"></a>
+## 🟣 IGV data steps
 
 1. Create bucket & set permissions (see [above](#main-bucket-layout-conventions)).
 2. Upload data:
@@ -296,7 +314,8 @@ Now others can read data in your bucket using k_stergachis_reader:
 
 ---
 
-## Mount directories
+<a name="mount-directories"></a>
+## 🟢 Mount directories
 
 Modify variables $buckets and $reader near the top of this script and mount (read-only) directories that you want to access like they live on Klone
 
@@ -360,7 +379,8 @@ exit 0
 
 ---
 
-## Space allocations
+<a name="space-allocations"></a>
+## 🔵 Space allocations
 
 We have 600 TB total.  Allocations can change easily through UW-IT.
 
@@ -378,7 +398,7 @@ These are the current allocations and space used for lab-wide accounts.
 | mvollger      | 1TB/0.9TiB   |   --   |
 | olivecb       | 5TB/4.5TiB   |   --   |
 | sjn           | 5TB/4.5TiB   |   --   |
-| smaht         | 230TB/209TiB | 102TiB |
+| smaht         | 230TB/209TiB | 125TiB |
 | stergachislab | 97TB/88TiB   | 29TiB  |
 | swansoe       | 5TB/4.5TiB   |   --   |
 | userprod      | 207TB/188TiB | 125TiB |
