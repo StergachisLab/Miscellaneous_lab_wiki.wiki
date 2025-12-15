@@ -91,7 +91,7 @@ Find and download data: https://s3.kopah.uw.edu/smaht/index.html
 <a name="create-your-first-bucket-add-content"></a>
 ## 🟢 Create your first bucket; add content
 
-    (using yjkwon5 as our example person)
+(using yjkwon5 as our example person)
 
     echo "hello world" > hello.txt
     rclone copy hello.txt k_smaht:smaht/analysis/yjkwon5/
