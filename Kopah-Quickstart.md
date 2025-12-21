@@ -84,8 +84,8 @@ Should see:
 
     echo "hello world" > hello.txt
     echo "bye world" > bye.txt
-    rclone copy hello.txt k_mhsohny:mhsohny/
-    rclone copy bye.txt k_mhsohny:mhsohny/subfolder1/
+    rclone copyto hello.txt k_mhsohny:mhsohny/hello.txt
+    rclone copyto bye.txt k_mhsohny:mhsohny/subfolder1/bye.txt
     rclone ls k_mhsohny:mhsohny
 
 ---
@@ -398,7 +398,7 @@ These are the current allocations and space used for lab-wide accounts.
 | mvollger      | 1TB/0.9TiB   |   --   |
 | olivecb       | 5TB/4.5TiB   |   --   |
 | sjn           | 5TB/4.5TiB   |   --   |
-| smaht         | 230TB/209TiB | 125TiB |
+| smaht         | 230TB/209TiB | 131TiB |
 | stergachislab | 97TB/88TiB   | 29TiB  |
 | swansoe       | 5TB/4.5TiB   |   --   |
 | userprod      | 207TB/188TiB | 125TiB |
