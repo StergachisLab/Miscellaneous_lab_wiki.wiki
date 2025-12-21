@@ -94,7 +94,7 @@ Find and download data: https://s3.kopah.uw.edu/smaht/index.html
 (using yjkwon5 as our example person)
 
     echo "hello world" > hello.txt
-    rclone copy hello.txt k_smaht:smaht/analysis/yjkwon5/
+    rclone copyto hello.txt k_smaht:smaht/analysis/yjkwon5/hello.txt
     rclone ls k_smaht:smaht/analysis/yjkwon5
 
 ---
