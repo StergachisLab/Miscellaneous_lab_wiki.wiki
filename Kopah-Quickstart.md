@@ -74,7 +74,7 @@ Should see:
 
 - `rclone lsf` — lists **files and directories** at the given level (non-recursive)
 - `rclone lsd` — lists **only directories** at the given level (non-recursive)
-- `rclone ls` — **recursively lists** all files starting at the given level, including file sizes
+- `rclone lsl` — **recursively lists** all files starting at the given level, including file sizes and timestamps
 
 
 ---
