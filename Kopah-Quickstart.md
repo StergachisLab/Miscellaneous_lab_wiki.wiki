@@ -140,6 +140,24 @@ Upload as pseudo-symlinks:
 
     rclone copy path-to-klone-symlink k_mhsohny:mhsohny/dir-with-symlink-files/ --links
 
+### 💡 Download note (pseudo-symlinks → real symlinks):
+
+pseudo-symlinks are stored as `.rclonelink` files on Kopah<br/>
+Convert them back to real symlinks locally after download:
+
+```bash
+#!/bin/bash
+# Convert all .rclonelink files to actual symlinks
+
+ROOT_DIR="." # set as appropriate
+
+find "$ROOT_DIR" -type f -name "*.rclonelink" | while read f; do
+    target=$(<"$f")
+    link_name="${f%.rclonelink}"
+    ln -sf "$target" "$link_name"
+done
+```
+
 ---
 
 <a name="delete-files-and-folders"></a>
@@ -317,7 +335,7 @@ Now others can read data in your bucket using k_stergachis_reader:
 <a name="mount-directories"></a>
 ## 🟢 Mount directories
 
-Modify variables $buckets and $reader near the top of this script and mount (read-only) directories that you want to access like they live on Klone
+Modify variables $buckets and $reader near the top of this script and mount (read-only) directories that you want to access like they live on Hyak
 
 ```tcsh
 #!/bin/tcsh -ef
