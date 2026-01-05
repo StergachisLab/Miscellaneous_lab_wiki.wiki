@@ -2,6 +2,7 @@
 * Make sure the keycard works for the building and share the lab access code. 
 * add to slack
 * add to hyak
+* add to github
 * set up ssh to hyak. We recommended following both these links: 
     * https://hyak.uw.edu/docs/setup/ssh/
     * https://github.com/StergachisLab/Miscellaneous_lab_wiki/wiki/Mitchells-shell-tips#ssh-tips
