@@ -26,6 +26,23 @@ ln -s /mmfs1/gscratch/stergachislab/${USER}/.cache ~/.
 ```
 If these folders already exist in your home first move them to the lab volume then soft link them back as shown above.
 
+To create a quick batch script to automate making these hidden folders, copy the text above and into a file `hidden_folders.txt` in your lab volume. Then:
+```
+sed 's/^/mkdir /' hidden_folders.txt > make_hidden_folders.sh
+```
+Execute the batch script in your lab volume:
+```
+sh make_hidden_folders.sh
+```
+To create a quick batch script to link all these hidden folders to your home directory:
+```
+sed 's|^|ln -s /mmfs1/gscratch/stergachislab/${USER}/|; s|$| ~/.|' hidden_folders.txt > link_hidden_folders.sh
+```
+Execute the batch script:
+```
+sh link_hidden_folders.sh
+```
+
 # conda
 Just don't install conda in your home. It defaults there, but you will be much happier if you instead install it here:
 ```
