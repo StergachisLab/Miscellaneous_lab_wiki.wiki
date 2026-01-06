@@ -410,14 +410,16 @@ These are the current allocations and space used for lab-wide accounts.
 | asedeno       | 10TB/9TiB    |   --   |
 | bmallo        | 5TB/4.5TiB   |   --   |
 | bohaczuk      | 8TB/7.2TiB   |   --   |
+| claflamm      | 5TB/4.5TiB   |   --   |
 | dubocd        | 5TB/4.5TiB   |   --   |
+| hprc          | 25TB/22.7TiB |   --   |
 | mhsohny       | 10TB/9TiB    |   --   |
 | minkinaa      | 5TB/4.5TiB   |   --   |
 | mvollger      | 1TB/0.9TiB   |   --   |
 | olivecb       | 5TB/4.5TiB   |   --   |
 | sjn           | 5TB/4.5TiB   |   --   |
 | smaht         | 230TB/209TiB | 131TiB |
-| stergachislab | 97TB/88TiB   | 29TiB  |
+| stergachislab | 67TB/61TiB   | 29TiB  |
 | swansoe       | 5TB/4.5TiB   |   --   |
 | userprod      | 207TB/188TiB | 125TiB |
 | yhhc          | 5TB/4.5TiB   |   --   |
