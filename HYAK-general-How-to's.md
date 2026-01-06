@@ -2,7 +2,7 @@ Check the hyak documentation for how to get started:
 
 https://hyak.uw.edu/docs/
 
-And here is the link to OnDemand portal for quick GUI (view small files) and IDE (Jupyter, RStudio) access:
+And here is a link to the OnDemand portal for quick GUI (view small files) and IDE (Jupyter, RStudio) access:
 
 https://ondemand.hyak.uw.edu/pun/sys/dashboard
 
