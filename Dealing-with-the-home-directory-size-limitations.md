@@ -42,6 +42,7 @@ Execute the batch script:
 ```
 sh link_hidden_folders.sh
 ```
+Double check your home directory to ensure links were created correctly `cd ~/.` and `ls -al`.
 
 # conda
 Just don't install conda in your home. It defaults there, but you will be much happier if you instead install it here:
