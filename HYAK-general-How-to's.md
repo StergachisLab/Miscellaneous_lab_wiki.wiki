@@ -10,3 +10,10 @@ Additionally, I suggest you try using `tmux` in all your sessions.
 If you're not familiar with tmux, here's a wonderful cheatsheet with all 
 the quick start info that you need: https://tmuxcheatsheet.com/quick-start/
 
+## Useful commands
+
+Check the hyak/klone storage usage across all users in your group:
+```
+hyakstorage -u
+```
+
