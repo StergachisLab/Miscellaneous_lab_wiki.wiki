@@ -307,7 +307,7 @@ update policy:
     s3cmd setacl s3://mhsohny --acl-grant=read:stergachis_reader
 
 
-Now others can read data in your bucket using k_stergachis_reader:
+Now others (in our lab) can read data in your bucket using k_stergachis_reader:
 
     rclone lsf k_stergachis_reader:mhsohny
 
