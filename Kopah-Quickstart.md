@@ -16,10 +16,10 @@
 - [Delete files and folders](#delete-files-and-folders)
 - [List all buckets](#list-all-buckets)
 - [Check bucket or dir size](#check-bucket-or-dir-size)
-- [Create a presigned URL](#create-a-presigned-url)
 - [Configure s3cmd](#configure-s3cmd)
-- [Public bucket/folder](#public-bucketfolder)
 - [Main bucket layout conventions](#main-bucket-layout-conventions)
+- [Create a presigned URL](#create-a-presigned-url)
+- [Public bucket/folder](#public-bucketfolder)
 - [IGV data steps](#igv-data-steps)
 - [Mount directories](#mount-directories)
 - [Space allocations](#space-allocations)
@@ -188,20 +188,6 @@ Delete recursively:
 
 ---
 
-<a name="create-a-presigned-url"></a>
-## 🟢 Create a presigned URL
-
-    rclone link k_mhsohny:mhsohny/web/private/path-to-file.bam
-
-For a whole folder:
-
-    tar -czf everything.tgz <my-directory>
-    rclone copy everything.tgz k_mhsohny:mhsohny/web/private/
-    rm everything.tgz
-    rclone link k_mhsohny:mhsohny/web/private/everything.tgz
-
----
-
 <a name="configure-s3cmd"></a>
 ## 🟣 Configure s3cmd
 
@@ -220,6 +206,63 @@ For a whole folder:
     secret_key = <find key in ~/kopah_uwnetid>
 ```
   > ⚠️ Remarkably, it is imperative that the comment line '# Login credentials' is present as shown
+---
+
+<a name="main-bucket-layout-conventions"></a>
+## 🟣 Main bucket layout conventions
+
+Create your main bucket named after your uwnetid by copying up your first file if needed.
+
+    rclone copy myfile.txt k_mhsohny:mhsohny/
+
+Create a policy that allows stergachis_reader to read and download data from your bucket.  Save as policy.json.
+```json
+    {
+      "Version": "2012-10-17",
+      "Statement": [
+        {
+          "Sid": "AllowReaderListBucket",
+          "Effect": "Allow",
+          "Principal": { "AWS": "arn:aws:iam:::user/stergachis_reader" },
+          "Action": [
+            "s3:GetObject",
+            "s3:ListBucket"
+          ],
+          "Resource": [
+            "arn:aws:s3:::mhsohny",
+            "arn:aws:s3:::mhsohny/*"
+          ]
+        }
+      ]
+    }
+```
+
+update policy:
+
+    s3cmd setpolicy policy.json s3://mhsohny
+    s3cmd setacl s3://mhsohny --acl-grant=read:stergachis_reader
+
+
+Now others (in our lab) can read data in your bucket using k_stergachis_reader:
+
+    rclone lsf k_stergachis_reader:mhsohny
+
+---
+
+<a name="create-a-presigned-url"></a>
+## 🟢 Create a presigned URL
+
+Link to private data which is good for 1 week by default.
+
+    rclone link k_mhsohny:mhsohny/web/private/path-to-file.bam
+
+For a whole folder:
+
+    tar -czf everything.tgz <my-directory>
+    rclone copy everything.tgz k_mhsohny:mhsohny/web/private/
+    rm everything.tgz # local
+    rclone link k_mhsohny:mhsohny/web/private/everything.tgz
+
 ---
 
 <a name="public-bucketfolder"></a>
@@ -269,47 +312,6 @@ See your current bucket policy:
 
 Set your bucket policy:  
     `s3cmd setpolicy public-policy.json s3://mhsohny`
-
----
-
-<a name="main-bucket-layout-conventions"></a>
-## 🟣 Main bucket layout conventions
-
-Create your main bucket named after your uwnetid by copying up your first file if needed.
-
-    rclone copy myfile.txt k_mhsohny:mhsohny/
-
-Create a policy that allows stergachis_reader to read and download data from your bucket.  Save as policy.json.
-```json
-    {
-      "Version": "2012-10-17",
-      "Statement": [
-        {
-          "Sid": "AllowReaderListBucket",
-          "Effect": "Allow",
-          "Principal": { "AWS": "arn:aws:iam:::user/stergachis_reader" },
-          "Action": [
-            "s3:GetObject",
-            "s3:ListBucket"
-          ],
-          "Resource": [
-            "arn:aws:s3:::mhsohny",
-            "arn:aws:s3:::mhsohny/*"
-          ]
-        }
-      ]
-    }
-```
-
-update policy:
-
-    s3cmd setpolicy policy.json s3://mhsohny
-    s3cmd setacl s3://mhsohny --acl-grant=read:stergachis_reader
-
-
-Now others (in our lab) can read data in your bucket using k_stergachis_reader:
-
-    rclone lsf k_stergachis_reader:mhsohny
 
 ---
 
