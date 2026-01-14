@@ -348,7 +348,10 @@ Mount or unmount Kopah buckets (in cwd):
     kopah-mount
     kopah-unmount
 
-Or, copy those and modify the list of buckets to fit your needs.
+The default buckets are your `uw-netid`, `userprod`, and `stergachis`.  You can pass in any bucket name(s) to override:
+
+    kopah-mount hprc stergachis
+    kopah-unmount hprc stergachis
 
 ---
 
