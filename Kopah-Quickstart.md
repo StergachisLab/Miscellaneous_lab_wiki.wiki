@@ -339,65 +339,16 @@ Set your bucket policy:
 <a name="mount-directories"></a>
 ## 🟢 Mount directories
 
-Modify variable $buckets near the top of this script and mount (read-only) directories that you want to access like they live on Hyak
+Put in your ~/.bashrc (then start a new terminal)
 
-```tcsh
-#!/bin/tcsh -ef
-# author : sjn
+    export PATH=${PATH}:/mmfs1/gscratch/stergachislab/bin
 
-set buckets = (sjn smaht stergachis userprod)
-set reader = k_stergachis_reader
+Mount or unmount Kopah buckets (in cwd):
 
-set opts = "[-u|--unmount]"
-set usage = `echo "$0:t $opts"`
+    kopah-mount
+    kopah-unmount
 
-@ do_unmount = 0
-foreach param (`seq 1 $#argv`)
-  set val = $argv[$param]
-  if ( "--help" == "$val" ) then
-    echo "$usage"
-    exit 0
-  else if ( "-u" == "$val" || "--unmount" == "$val" ) then
-    @ do_unmount = 1
-  else
-    printf "Unknown option %s\n\n" $val
-    echo "$usage"
-    exit -1
-  endif
-end
-
-set here = `pwd`
-
-foreach b ($buckets)
-  set target = "$here/mnt.$b"
-  mkdir -p $target
-  @ is_mounted = `mount | awk -v path="$target" '$0 ~ path { found=1 } END { print found }'`
-
-  if ( $do_unmount == 0 ) then # mount
-    if ( $is_mounted != 0 ) then
-      echo "Already mounted: $here/mnt.$b"
-    else
-      rclone mount $reader":"$b $target \
-        --read-only \
-        --daemon \
-        --vfs-cache-mode full \
-        --vfs-cache-max-size 100G \
-        --vfs-read-chunk-size 64M \
-        --vfs-read-chunk-size-limit 1G
-        --dir-cache-time=5m \
-        --attr-timeout=60s \
-        --log-file=$here/rclone.mnt.$b.log \
-        --log-level=INFO
-    endif
-  else # do_unmount
-    if ( $is_mounted != 0 ) then
-      fusermount -u $target
-    endif
-  endif
-end
-
-exit 0
-```
+Or, copy those and modify the list of buckets to fit your needs.
 
 ---
 
