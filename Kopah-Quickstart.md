@@ -86,7 +86,7 @@ Should see:
     echo "bye world" > bye.txt
     rclone copyto hello.txt k_mhsohny:mhsohny/hello.txt
     rclone copyto bye.txt k_mhsohny:mhsohny/subfolder1/bye.txt
-    rclone ls k_mhsohny:mhsohny
+    rclone lsf k_mhsohny:mhsohny
 
 ---
 
