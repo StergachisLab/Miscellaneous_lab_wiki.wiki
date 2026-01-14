@@ -136,11 +136,11 @@ You can pipe data directly to Kopah without creating a local file.
 
 Upload actual (dereferenced) files:
 
-    rclone copy -L path-to-klone-symlink k_mhsohny:mhsohny/my-fancy-directory/
+    rclone copy -L path-to-hyak-symlink k_mhsohny:mhsohny/my-fancy-directory/
 
 Upload as pseudo-symlinks:
 
-    rclone copy path-to-klone-symlink k_mhsohny:mhsohny/dir-with-symlink-files/ --links
+    rclone copy path-to-hyak-symlink k_mhsohny:mhsohny/dir-with-symlink-files/ --links
 
 ### 💡 Download note (pseudo-symlinks → real symlinks):
 
