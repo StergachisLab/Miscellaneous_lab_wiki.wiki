@@ -339,7 +339,7 @@ Set your bucket policy:
 <a name="mount-directories"></a>
 ## 🟢 Mount directories
 
-Modify variables $buckets and $reader near the top of this script and mount (read-only) directories that you want to access like they live on Hyak
+Modify variable $buckets near the top of this script and mount (read-only) directories that you want to access like they live on Hyak
 
 ```tcsh
 #!/bin/tcsh -ef
