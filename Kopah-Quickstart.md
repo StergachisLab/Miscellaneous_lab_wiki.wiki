@@ -292,18 +292,17 @@ This json file also shows that stergachis_reader can list private content in sjn
       "Resource": "arn:aws:s3:::sjn/web/public/*"
     },
     {
-      "Sid": "AllowListForPrivate",
+      "Sid": "AllowReaderListBucket",
       "Effect": "Allow",
-      "Principal": {
-        "AWS": "stergachis_reader"
-      },
-      "Action": "s3:ListBucket",
-      "Resource": "arn:aws:s3:::sjn",
-      "Condition": {
-        "StringLike": {
-          "s3:prefix": "web/private/*"
-        }
-      }
+      "Principal": { "AWS": "arn:aws:iam:::user/stergachis_reader" },
+      "Action": [
+        "s3:GetObject",
+        "s3:ListBucket"
+      ],
+      "Resource": [
+        "arn:aws:s3:::sjn",
+        "arn:aws:s3:::sjn/*"
+      ]
     }
   ]
 }
