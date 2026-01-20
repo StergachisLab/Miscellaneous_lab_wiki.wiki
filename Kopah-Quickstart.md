@@ -331,8 +331,23 @@ Set your bucket policy:
 
         s3cmd setacl "s3://mhsohny/igv/" --acl-grant=read:stergachis_reader --recursive
 
-4. On your local machine, set up credentials for stergachis_reader as your [default] in ~/.aws/credentials.
+4. On your local machine, set up credentials for stergachis_reader. IGV uses 2 files in ~/.aws/ on your local machine.<br/>
 
+    a) create ~/.aws/config with the following content:
+    ```
+    [default]
+    region = us-west-2
+    output = json
+    endpoint_url = https://s3.kopah.uw.edu
+    ```
+
+    b) create ~/.aws/credentials with the following content:<br/>
+        (Two keys are the same as k_stergachis_reader in [Configure rclone](#configure-rclone))<br/>
+    ```
+    [default]
+    aws_access_key_id = <your stergachis_reader Access Key>
+    aws_secret_access_key = <your stergachis_reader Secret Key>
+    ```
 ---
 
 <a name="mount-directories"></a>
