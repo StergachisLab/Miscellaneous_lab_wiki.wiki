@@ -379,24 +379,24 @@ These are the current allocations and space used for lab-wide accounts.
 | User          |     Quota    |  Used  |
 |---------------|--------------|--------|
 | absterga      | 2TB/1.8TiB   |   --   |
-| asedeno       | 10TB/9TiB    |   --   |
-| blcs          | 5TB/4.5TiB   |   --   |
-| bmallo        | 5TB/4.5TiB   |   --   |
-| bohaczuk      | 8TB/7.2TiB   |   --   |
-| claflamm      | 5TB/4.5TiB   |   --   |
-| dubocd        | 5TB/4.5TiB   |   --   |
+| asedeno       | 25TB/22.7TiB |   --   |
+| blcs          | 2TB/1.8TiB   |   --   |
+| bmallo        | 2TB/1.8TiB   |   --   |
+| bohaczuk      | 2TB/1.8TiB   |   --   |
+| claflamm      | 2TB/1.8TiB   |   --   |
+| dubocd        | 2TB/1.8TiB   |   --   |
 | hprc          | 25TB/22.7TiB |   --   |
 | mhsohny       | 20TB/18TiB   |   --   |
 | minkinaa      | 5TB/4.5TiB   |   --   |
-| mjohnso8      | 5TB/4.5TiB   |   --   |
-| mvollger      | 1TB/0.9TiB   |   --   |
-| olivecb       | 5TB/4.5TiB   |   --   |
+| mjohnso8      | 2TB/1.8TiB   |   --   |
+| mvollger      | 2TB/1.8TiB   |   --   |
+| olivecb       | 2TB/1.8TiB   |   --   |
 | sjn           | 5TB/4.5TiB   |   --   |
 | smaht         | 270TB/245TiB | 184TiB |
-| stergachislab | 47TB/42TiB   | 29TiB  |
-| swansoe       | 5TB/4.5TiB   |   --   |
-| userprod      | 167TB/152TiB | 131TiB |
-| yhhc          | 5TB/4.5TiB   |   --   |
+| stergachislab | 42TB/38TiB   | 35TiB  |
+| swansoe       | 2TB/1.8TiB   |   --   |
+| userprod      | 186TB/169TiB | 131TiB |
+| yhhc          | 2TB/1.8TiB   |   --   |
 
 
 ---
