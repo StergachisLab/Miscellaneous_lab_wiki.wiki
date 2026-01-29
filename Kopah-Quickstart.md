@@ -376,7 +376,8 @@ We have 600 TB total.  Allocations can change easily through UW-IT.
 
 You can check how much allocation you have used by typing: 
 
-rclone size k_mhsohny:
+    rclone size k_mhsohny:
+
 ---
 
 
