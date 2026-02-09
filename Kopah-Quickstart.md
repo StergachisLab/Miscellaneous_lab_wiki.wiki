@@ -319,7 +319,8 @@ Set your bucket policy:
 <a name="igv-data-steps"></a>
 ## 🟣 IGV data steps
 
-💡 If you want to view an IGV session file downloaded from Prod-Reporter, you only need to do step 4 here.
+💡 You will need IGV version >= 2.19.2.<br/>
+💡 If you want to view an IGV session file downloaded from Prod-Reporter, you only need to do step 4 here.<br/><br/>
 
 1. Create bucket & set permissions (see [above](#main-bucket-layout-conventions)).
 2. Upload data:
