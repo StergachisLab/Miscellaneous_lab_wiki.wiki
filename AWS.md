@@ -17,6 +17,21 @@ aws_secret_access_key =
 ```
 where you fill out `aws_access_key_id` and `aws_secret_access_key` with your information.
 
+Create/edit as well the config file:
+```
+~/.aws/config
+```
+with the following information:
+
+and then add this information to the file:
+```
+[default]
+region = us-west-2
+output = json
+endpoint_url = https://s3.kopah.uw.edu
+```
+
+
 And once you do that you can open IGV and directly load bam files using the s3 path via load url:
 ![image](https://github.com/StergachisLab/Miscellaneous_lab_wiki/assets/6935283/40528234-5a2f-4f47-85e3-fd89aae821fc)
 
