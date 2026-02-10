@@ -78,3 +78,11 @@ scp abc@lolo.uw.edu:/archive/stergachis-lab/[data-directory]/mydir.tar /gscratch
 
 * Can I delete files from tape to make more space?
 Yes
+
+<br/>
+* How do I know how much space on tape a directory is taking up?<br/>
+You must use the apparent size:<br/>
+
+```
+du -sh --apparent-size
+```
