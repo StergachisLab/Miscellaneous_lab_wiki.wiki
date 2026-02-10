@@ -17,7 +17,7 @@ aws_secret_access_key =
 ```
 where you fill out `aws_access_key_id` and `aws_secret_access_key` with your information.
 
-Create/edit as well the config file:
+If you are using files from Kopah, then please create & edit the config file:
 ```
 ~/.aws/config
 ```
