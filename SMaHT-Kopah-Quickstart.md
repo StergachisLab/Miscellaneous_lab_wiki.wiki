@@ -149,23 +149,9 @@ Upload as pseudo-symlinks:
 
     rclone copy path-to-hyak-symlink k_smaht:smaht/analysis/yjkwon5/dir-with-symlink-files/ --links
 
-### 💡 Download note (pseudo-symlinks → real symlinks):
+Download a directory that includes pseudo-symlinks and automatically convert them back to symlinks:
 
-pseudo-symlinks are stored as `.rclonelink` files on Kopah<br/>
-Convert them back to real symlinks locally after download:
-
-```bash
-#!/bin/bash
-# Convert all .rclonelink files to actual symlinks
-
-ROOT_DIR="." # set as appropriate
-
-find "$ROOT_DIR" -type f -name "*.rclonelink" | while read f; do
-    target=$(<"$f")
-    link_name="${f%.rclonelink}"
-    ln -sf "$target" "$link_name"
-done
-```
+    rclone copy k_mhsohny:mhsohny/dir-with-symlink-files/ . --links
 
 ---
 
