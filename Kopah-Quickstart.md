@@ -387,7 +387,7 @@ These are the current allocations and space used for lab-wide accounts.
 | mjohnso8      | 2TB/1.8TiB   |   --   |
 | mvollger      | 2TB/1.8TiB   |   --   |
 | olivecb       | 2TB/1.8TiB   |   --   |
-| sjn           | 11TB/4.5TiB  |   --   |
+| sjn           | 11TB/10TiB  |   --   |
 | smaht         | 270TB/245TiB | 237TiB |
 | stergachislab | 42TB/38TiB   | 30TiB  |
 | swansoe       | 2TB/1.8TiB   |   --   |
