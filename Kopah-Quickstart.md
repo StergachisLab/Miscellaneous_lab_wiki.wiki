@@ -76,8 +76,8 @@ Should see:
 
 - `rclone lsf` — lists **files and directories** at the given level (non-recursive)
 - `rclone lsd` — lists **only directories** at the given level (non-recursive)
-- `rclone lsl` — **recursively lists** all files starting at the given level, including file sizes and timestamps
-
+- `rclone lsl` — **recursively lists** all files starting at the given level, including file sizes and timestamps<br/><br/>
+  💡 Adding `--list-fast` option helps speed up things if listing out a huge number of items.<br/>
 
 ---
 
@@ -391,7 +391,7 @@ These are the current allocations and space used for lab-wide accounts.
 | smaht         | 270TB/245TiB | 237TiB |
 | stergachislab | 42TB/38TiB   | 30TiB  |
 | swansoe       | 2TB/1.8TiB   |   --   |
-| userprod      | 186TB/169TiB | 157TiB |
+| userprod      | 186TB/169TiB | 159TiB |
 | yhhc          | 2TB/1.8TiB   |   --   |
 
 
