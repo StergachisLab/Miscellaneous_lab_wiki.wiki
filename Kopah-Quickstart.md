@@ -361,7 +361,7 @@ The default buckets are your `uw-netid`, `userprod`, and `stergachis`.  You can 
 <a name="space-allocations"></a>
 ## 🔵 Space allocations
 
-We have 600 TB total.  Allocations can change easily through UW-IT.
+We have 600 TB total (currently borrowing more 10 TB).  Allocations can change easily through UW-IT.
 
 You can check how much allocation you have used by typing  (replace mhsohny with your uwnetid): 
 
@@ -375,7 +375,7 @@ These are the current allocations and space used for lab-wide accounts.
 | User          |     Quota    |  Used  |
 |---------------|--------------|--------|
 | absterga      | 0TB/0TiB     |   --   |
-| asedeno       | 25TB/22.7TiB |   --   |
+| asedeno       | 35TB/31.8TiB |   --   |
 | blcs          | 2TB/1.8TiB   |   --   |
 | bmallo        | 0TB/0TiB     |   --   |
 | bohaczuk      | 2TB/1.8TiB   |   --   |
