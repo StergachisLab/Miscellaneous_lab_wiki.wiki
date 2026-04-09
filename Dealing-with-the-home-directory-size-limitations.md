@@ -8,6 +8,7 @@ mkdir -p /mmfs1/gscratch/stergachislab/${USER}
 ```
 Then I recommend make these folders within that directory:
 ```
+.pixi
 .apptainer
 .local
 .conda
