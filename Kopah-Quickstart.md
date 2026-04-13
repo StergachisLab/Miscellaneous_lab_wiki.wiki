@@ -382,17 +382,17 @@ These are the current allocations and space used for lab-wide accounts.
 | claflamm      | 2TB/1.8TiB   |   --   |
 | chiyy         | 2TB/1.8TiB   |   --   |
 | dubocd        | 0TB/0TiB     |   --   |
-| hprc          | 25TB/22.7TiB |   --   |
+| hprc          | 50TB/45.4TiB |   --   |
 | mhsohny       | 20TB/18TiB   |   --   |
 | minkinaa      | 5TB/4.5TiB   |   --   |
 | mjohnso8      | 2TB/1.8TiB   |   --   |
 | mvollger      | 2TB/1.8TiB   |   --   |
 | olivecb       | 2TB/1.8TiB   |   --   |
-| sjn           |  9TB/10TiB   |   --   |
-| smaht         | 270TB/245TiB | 238TiB |
-| stergachislab | 42TB/38TiB   | 30TiB  |
+| sjn           | 24TB/21.8TiB |   --   |
+| smaht         | 395TB/359TiB | 238TiB |
+| stergachislab | 42TB/38TiB   | 36TiB  |
 | swansoe       | 2TB/1.8TiB   |   --   |
-| userprod      | 186TB/169TiB | 167TiB |
+| userprod      | 311TB/282TiB | 167TiB |
 | yhhc          | 2TB/1.8TiB   |   --   |
 
 
