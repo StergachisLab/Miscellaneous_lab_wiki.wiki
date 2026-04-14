@@ -66,7 +66,7 @@ Create `~/.config/rclone/rclone.conf` (replace `mhsohny` with your uwnetid):
 
     rclone lsf k_stergachis_reader:userprod/
 
-Should see:
+Should see (at least):
 
     data-store/
     production/
