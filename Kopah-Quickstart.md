@@ -29,7 +29,7 @@
 <a name="install-rclone"></a>
 ## 🟣 Install rclone
 
-There is also an older version already available at: /usr/bin/rclone
+There is a version already available at: /usr/bin/rclone
 
     conda create -n rclone
     conda activate rclone
