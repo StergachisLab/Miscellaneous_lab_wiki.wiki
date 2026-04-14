@@ -298,7 +298,7 @@ See your current bucket policy:
     `s3cmd info s3://mhsohny`
 
 Set your bucket policy:  
-    `s3cmd setpolicy public-policy.json s3://mhsohny`
+    `s3cmd setpolicy public-policy.json s3://sjn`
 
 ---
 
