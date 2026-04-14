@@ -29,7 +29,8 @@
 <a name="install-rclone"></a>
 ## 🟣 Install rclone
 
-There is a version already available at: /usr/bin/rclone
+There is a version already available at: /usr/bin/rclone<br/>
+You can also add via conda if you prefer
 
     conda create -n rclone
     conda activate rclone
