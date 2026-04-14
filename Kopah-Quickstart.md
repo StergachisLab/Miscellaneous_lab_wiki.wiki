@@ -264,7 +264,7 @@ Here's a sample policy that allows public access to:
 
 There is a distinction between 'get' and 'list'.  In this example, I allow 'GetObject' but not 'ListBucket' to sjn/web/public/.
 If I send a hyperlink to a file, someone can see it in their browser.  But, they cannot navigate through my directories.
-This json file also shows that stergachis_reader can list private content in sjn/web/private/.
+This json file also shows that stergachis_reader can list private content in any of my buckets/folders.
 
 ```json
 {
