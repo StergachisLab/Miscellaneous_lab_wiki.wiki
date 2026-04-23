@@ -267,6 +267,8 @@ There is a distinction between 'get' and 'list'.  In this example, I allow 'GetO
 If I send a hyperlink to a file, someone can see it in their browser.  But, they cannot navigate through my directories.
 This json file also shows that stergachis_reader can list private content in any of my buckets/folders.
 
+Change sjn to your uwnetid.
+
 ```json
 {
   "Version": "2012-10-17",
