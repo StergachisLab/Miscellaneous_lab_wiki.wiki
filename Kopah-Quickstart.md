@@ -49,6 +49,8 @@ Create `~/.config/rclone/rclone.conf` (replace `mhsohny` with your uwnetid):
     access_key_id = <find key in ~/kopah_uwnetid>
     secret_access_key = <find key in ~/kopah_uwnetid>
     endpoint = https://s3.kopah.uw.edu
+    use_already_exists = false
+    compress = true
 
     [k_stergachis_reader]
     type = s3
@@ -56,6 +58,8 @@ Create `~/.config/rclone/rclone.conf` (replace `mhsohny` with your uwnetid):
     access_key_id = <find key in ~/kopah_stergachis_reader>
     secret_access_key = <find key in ~/kopah_stergachis_reader>
     endpoint = https://s3.kopah.uw.edu
+    use_already_exists = false
+    compress = true
 
 💡 `k_` prefix helps you remember these are Kopah keys.<br/>
 💡 You can rename `k_stergachis_reader` to `k_sr` or something else short if you prefer.
