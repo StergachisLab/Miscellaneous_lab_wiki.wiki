@@ -63,6 +63,7 @@ Create `~/.config/rclone/rclone.conf` (replace `mhsohny` with your uwnetid):
 
 💡 `k_` prefix helps you remember these are Kopah keys.<br/>
 💡 You can rename `k_stergachis_reader` to `k_sr` or something else short if you prefer.
+  > ⚠️ Kopah will sometimes download small, plain text/html files as gzipped files. 'compress = true' prevents that annoyance.
 
 ---
 
