@@ -383,7 +383,7 @@ These are the current allocations and space used for lab-wide accounts.
 | User          |     Quota    |  Used  |
 |---------------|--------------|--------|
 | absterga      | 0TB/0TiB     |   --   |
-| asedeno       | 35TB/31.8TiB |   --   |
+| asedeno       | 55TB/50TiB   |   --   |
 | blcs          | 2TB/1.8TiB   |   --   |
 | bmallo        | 0TB/0TiB     |   --   |
 | bohaczuk      | 2TB/1.8TiB   |   --   |
@@ -402,7 +402,7 @@ These are the current allocations and space used for lab-wide accounts.
 | smaht         | 395TB/359TiB | 250TiB |
 | stergachislab | 52TB/47TiB   | 37TiB  |
 | swansoe       | 2TB/1.8TiB   |   --   |
-| userprod      | 294TB/267TiB | 186TiB |
+| userprod      | 274TB/249TiB | 186TiB |
 | yhhc          | 4TB/3.6TiB   |   --   |
 
 
