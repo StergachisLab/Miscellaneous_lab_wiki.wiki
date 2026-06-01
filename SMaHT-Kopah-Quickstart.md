@@ -225,7 +225,7 @@ Capacity can increase.
 
 | User          |     Quota    |  Used  |
 |---------------|--------------|--------|
-| smaht         | 395TB/359TiB | 238TiB |
+| smaht         | 385TB/350TiB | 250TiB |
 
 
 ---
