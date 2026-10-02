@@ -403,7 +403,7 @@ These are the current allocations and space used for lab-wide accounts.
 | stergachislab | 52TB/47TiB   | 45TiB  |
 | swansoe       | 2TB/1.8TiB   |   --   |
 | tdreal        | 1TB/0.9TiB   |   --   |
-| userprod      | 263TB/239TiB | 253TiB |
+| userprod      | 263TB/239TiB | 230TiB |
 | yhhc          | 5TB/4.5TiB   |   --   |
 | zander82      | 1/0.9TiB     |   --   |
 
