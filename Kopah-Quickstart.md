@@ -389,7 +389,8 @@ These are the current allocations and space used for lab-wide accounts.
 | bohaczuk      | 2TB/1.8TiB   |   --   |
 | chiyy         | 2TB/1.8TiB   |   --   |
 | claflamm      | 6TB/5.4TiB   |   --   |
-| dubocd        | 10TB/9TiB    |   --   |
+| dpomales      | 1TB/0.9TiB   |   --   |
+| dubocd        | 9TB/8TiB     |   --   |
 | hprc          | 40TB/36.3TiB |  33TiB |
 | mahsom        | 1TB/0.9TiB   |   --   |
 | mhsohny       | 60TB/54.6TiB |   --   |
