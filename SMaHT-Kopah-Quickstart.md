@@ -53,6 +53,8 @@ Create `~/.config/rclone/rclone.conf`
     access_key_id = <find key in ~/kopah_smaht>
     secret_access_key = <find key in ~/kopah_smaht>
     endpoint = https://s3.kopah.uw.edu
+    use_already_exists = false
+    compress = true
 
     [k_smaht_reader]
     type = s3
@@ -60,9 +62,10 @@ Create `~/.config/rclone/rclone.conf`
     access_key_id = <find key in ~/kopah_smaht_reader>
     secret_access_key = <find key in ~/kopah_smaht_reader>
     endpoint = https://s3.kopah.uw.edu
+    use_already_exists = false
+    compress = true
 
 💡 `k_` prefix helps you remember these are Kopah keys.<br/>
-💡 You can rename `k_smaht_reader` to `k_sr` or something else short if you prefer.<br/>
 💡 You may not yet have ~/kopah_smaht_reader but we can get those for you.
 
 ---
