@@ -388,9 +388,9 @@ These are the current allocations and space used for lab-wide accounts.
 | bmallo        | 2TB/1.8TiB   |   --   |
 | bohaczuk      | 2TB/1.8TiB   |   --   |
 | chiyy         | 2TB/1.8TiB   |   --   |
-| claflamm      | 6TB/5.4TiB   |   --   |
+| claflamm      | 10TB/9TiB    |   --   |
 | dpomales      | 1TB/0.9TiB   |   --   |
-| dubocd        | 9TB/8TiB     |   --   |
+| dubocd        | 5TB/4.5TiB   |   --   |
 | hprc          | 40TB/36.3TiB |  33TiB |
 | mahsom        | 1TB/0.9TiB   |   --   |
 | mhsohny       | 60TB/54.6TiB |   --   |
@@ -401,8 +401,8 @@ These are the current allocations and space used for lab-wide accounts.
 | pguptax       | 1TB/0.9TiB   |   --   |
 | prod-reporter | 1TB/0.9TiB   |   --   |
 | sjn           | 14TB/12.7TiB |   --   |
-| smaht         | 349TB/318TiB | 311TiB |
-| stergachislab | 52TB/47TiB   |  38TiB |
+| smaht         | 342TB/311TiB | 282TiB |
+| stergachislab | 59TB/53.6TiB |  52TiB |
 | swansoe       | 2TB/1.8TiB   |   --   |
 | tdreal        | 1TB/0.9TiB   |   --   |
 | userprod      | 263TB/239TiB | 230TiB |
