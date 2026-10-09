@@ -402,7 +402,7 @@ These are the current allocations and space used for lab-wide accounts.
 | prod-reporter | 1TB/0.9TiB   |   --   |
 | sjn           | 14TB/12.7TiB |   --   |
 | smaht         | 342TB/311TiB | 282TiB |
-| stergachislab | 59TB/53.6TiB |  52TiB |
+| stergachislab | 59TB/53.6TiB |  44TiB |
 | swansoe       | 2TB/1.8TiB   |   --   |
 | tdreal        | 1TB/0.9TiB   |   --   |
 | userprod      | 263TB/239TiB | 230TiB |
