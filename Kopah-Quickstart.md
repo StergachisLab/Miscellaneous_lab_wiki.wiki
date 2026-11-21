@@ -391,6 +391,7 @@ These are the current allocations and space used for lab-wide accounts.
 | claflamm      | 10TB/9TiB    |   --   |
 | dpomales      | 1TB/0.9TiB   |   --   |
 | dubocd        | 1TB/0.9TiB   |   --   |
+| galaxy        | 1TB/0.9TiB   |   --   |
 | hprc          | 35TB/31.8TiB |  30TiB |
 | mahsom        | 1TB/0.9TiB   |   --   |
 | mhsohny       | 60TB/54.6TiB |   --   |
@@ -407,7 +408,7 @@ These are the current allocations and space used for lab-wide accounts.
 | stergachislab | 56TB/50.9TiB |  49TiB |
 | swansoe       | 2TB/1.8TiB   |   --   |
 | tdreal        | 1TB/0.9TiB   |   --   |
-| userprod      | 298TB/271TiB | 245TiB |
+| userprod      | 297TB/270TiB | 245TiB |
 | yhhc          | 5TB/4.5TiB   |   --   |
 | zander82      | 1/0.9TiB     |   --   |
 
